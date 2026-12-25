@@ -183,20 +183,55 @@ button:focus-visible,
   pointer-events: none;
 }
 
-/* Calm Winter Snow Canvas */
+/* Calm Winter Snow Canvas (Always On, Live Accumulation at Bottom) */
 #snowCanvas {
   position: fixed;
   inset: 0;
   width: 100%;
   height: 100%;
-  z-index: 2;
+  z-index: 30;
   pointer-events: none;
-  opacity: 0.78;
-  transition: opacity 0.35s var(--ease);
+  opacity: 0.88;
 }
 
-html.snow-off #snowCanvas {
-  opacity: 0;
+/* Snow Accumulation Caps on Architectural Ledges */
+.has-snow-cap {
+  position: relative;
+}
+
+.snow-cap {
+  position: absolute;
+  left: -1px;
+  right: -1px;
+  bottom: 100%;
+  width: calc(100% + 2px);
+  height: 13px;
+  pointer-events: none;
+  user-select: none;
+  display: block;
+  z-index: 6;
+}
+
+.snow-cap path {
+  fill: rgba(232, 240, 248, 0.88);
+}
+
+.snow-cap-stoksy path {
+  fill: rgba(226, 239, 234, 0.84);
+}
+
+.snow-cap-sm .snow-cap {
+  height: 9px;
+}
+
+html.light .snow-cap path {
+  fill: #ffffff;
+  filter: drop-shadow(0 -1px 0 rgba(145, 168, 192, 0.45));
+}
+
+html.light .snow-cap-stoksy path {
+  fill: #f6fbf8;
+  filter: drop-shadow(0 -1px 0 rgba(45, 106, 79, 0.28));
 }
 
 /* Subtle Architectural Grid Rails */
@@ -487,10 +522,10 @@ html.light .hero {
   gap: 10px;
 }
 
-/* 4-Column Architectural Index Strip at Bottom of Hero */
+/* 3-Column Architectural Index Strip at Bottom of Hero */
 .hero-index {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   border-top: 1px solid var(--line);
   border-left: 1px solid var(--line);
   background: var(--surface);
@@ -997,13 +1032,13 @@ html.light .stoksy-stage {
   height: 100%;
   object-fit: cover;
   object-position: top left;
-  filter: saturate(0.75) contrast(1.03);
-  transition: transform 0.5s var(--ease), filter 0.35s var(--ease);
+  filter: grayscale(1) brightness(0.84) contrast(1.06);
+  transition: transform 0.5s var(--ease), filter 0.38s var(--ease);
 }
 
 .project-item:hover .project-media img {
   transform: scale(1.025);
-  filter: saturate(1) contrast(1.04);
+  filter: grayscale(0) brightness(1) contrast(1.02);
 }
 
 .project-content {
@@ -1538,8 +1573,7 @@ html.light .stoksy-stage {
   .wrap { padding-inline: 24px; }
   .stoksy-workbench { grid-template-columns: 280px minmax(0, 1fr); }
   .stoksy-specs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .hero-index { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .hero-cell { border-bottom: 1px solid var(--line); }
+  .hero-index { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .monograph { grid-template-columns: 1fr; gap: 44px; }
 }
 
@@ -1564,6 +1598,8 @@ html.light .stoksy-stage {
 
 @media (max-width: 760px) {
   .wrap { padding-inline: 18px; }
+  .hero-index { grid-template-columns: 1fr; }
+  .hero-cell { border-bottom: 1px solid var(--line); }
   .menu-btn { display: grid; }
   .nav-links {
     display: none;

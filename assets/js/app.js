@@ -128,7 +128,7 @@
         { name: 'WPF Desktop' },
         { name: 'Windows Forms' },
         { name: 'ML.NET' },
-        { name: 'C++ (RFO)', icon: 'cplusplus/cplusplus-original.svg' }
+        { name: 'C++', icon: 'cplusplus/cplusplus-original.svg' }
       ]
     },
     {
@@ -263,7 +263,6 @@
       navAbout: 'About',
       navCerts: 'Certificates',
       navContact: 'Contact',
-      snowLabel: 'Toggle snow',
       themeLabel: 'Toggle color theme',
       menuLabel: 'Toggle menu',
 
@@ -276,10 +275,8 @@
       cell1Val: 'Stoksy ERP (Live)',
       cell2Label: 'Core stack',
       cell2Val: 'C#, .NET 10, SQL Server',
-      cell3Label: 'Engineering',
-      cell3Val: '3+ years, 174+ tests',
-      cell4Label: 'Background',
-      cell4Val: '16 y/o, RFO C++ prep',
+      cell3Label: 'Experience',
+      cell3Val: '3+ years building',
 
       stoksyKicker: 'Flagship production system, stoksyerp.com',
       stoksyLead: 'Multi-tenant Cloud and Offline LAN ERP, POS, CRM, and HR platform engineered from scratch on .NET 10, EF Core 10, SQL Server, WPF Desktop POS, and Docker Compose with Caddy SSL.',
@@ -293,8 +290,8 @@
       spec2Desc: 'Running live on Ubuntu 24.04 VPS (5 Docker services, Caddy SSL) alongside a standalone Windows Inno Setup offline installer.',
       spec3Title: 'Desktop POS & PDF',
       spec3Desc: '.NET 10 WPF retail terminal connected via certificate-pinned mTLS PosGateway, plus an isolated Chromium PDF engine.',
-      spec4Title: 'Security & Testing',
-      spec4Desc: 'Hardened for OWASP Top 10:2025 / ASVS 5.0 with TOTP 2FA, PBKDF2-SHA512, CSP nonces, RBAC, and 174+ passing Release tests.',
+      spec4Title: 'Security & Architecture',
+      spec4Desc: 'Hardened for OWASP Top 10:2025 / ASVS 5.0 with TOTP 2FA, PBKDF2-SHA512, CSP nonces, and role-based access control.',
 
       projectsNum: '02 / Selected Work',
       projectsTitle: 'Other Projects',
@@ -317,14 +314,12 @@
 
       aboutNum: '03 / Profile & Stack',
       aboutTitle: 'About Me',
-      aboutP1: 'I am a 16-year-old Full-Stack .NET developer and 10th-grade student from Azerbaijan (Sumgayit / Absheron), aiming for Computer Engineering while preparing for the National Informatics Olympiad (RFO, C++).',
+      aboutP1: 'I am a 16-year-old Full-Stack .NET developer and 10th-grade student from Azerbaijan, focused on backend engineering and preparing for a degree in Computer Engineering.',
       aboutP2: 'Over the past 3 years, I have focused on shipping maintainable, structured production systems rather than throwaway demos. <strong>Stoksy</strong> is the center of that work, covering real retail, warehouse, and multi-branch operations.',
       factLocation: 'Location',
-      factLocationVal: 'Absheron / Sumgayit, Azerbaijan',
+      factLocationVal: 'Azerbaijan',
       factEducation: 'Education',
       factEducationVal: 'Grade 10, Computer Engineering track',
-      factOlympiad: 'Algorithms',
-      factOlympiadVal: 'RFO Informatics (C++)',
       factLanguages: 'Languages',
       factLanguagesVal: 'Azerbaijani (Native), Turkish (Fluent), English (A2), Arabic (B2-C1 Grammar)',
 
@@ -351,7 +346,6 @@
       navAbout: 'Haqqımda',
       navCerts: 'Sertifikatlar',
       navContact: 'Əlaqə',
-      snowLabel: 'Qar effektini aç və ya bağla',
       themeLabel: 'Temanı dəyiş',
       menuLabel: 'Menyunu aç və ya bağla',
 
@@ -364,10 +358,8 @@
       cell1Val: 'Stoksy ERP (Canlı)',
       cell2Label: 'Əsas stack',
       cell2Val: 'C#, .NET 10, SQL Server',
-      cell3Label: 'Mühəndislik',
-      cell3Val: '3+ il, 174+ test',
-      cell4Label: 'Profil',
-      cell4Val: '16 yaş, RFO C++ hazırlıq',
+      cell3Label: 'Təcrübə',
+      cell3Val: '3+ il praktik inkişaf',
 
       stoksyKicker: 'Əsas canlı məhsul, stoksyerp.com',
       stoksyLead: '.NET 10, EF Core 10, SQL Server, WPF masaüstü POS və Docker Compose + Caddy SSL üzərində sıfırdan qurulmuş multi-tenant Bulud və Oflayn LAN ERP, POS, CRM və HR platforması.',
@@ -381,8 +373,8 @@
       spec2Desc: 'Ubuntu 24.04 VPS üzərində 5 Docker servisi + Caddy SSL ilə canlı bulud versiyası və Windows Inno Setup oflayn quraşdırıcısı.',
       spec3Title: 'Masaüstü POS və PDF',
       spec3Desc: 'Sertifikat pinli mTLS PosGateway üzərindən işləyən .NET 10 WPF kassa terminalı və izolyasiya olunmuş Chromium PDF mühərriki.',
-      spec4Title: 'Təhlükəsizlik və Test',
-      spec4Desc: 'OWASP Top 10:2025 / ASVS 5.0 auditi, TOTP 2FA, PBKDF2-SHA512, CSP nonce, RBAC icazələr və 174+ keçən Release test.',
+      spec4Title: 'Təhlükəsizlik və Arxitektura',
+      spec4Desc: 'OWASP Top 10:2025 / ASVS 5.0 auditi, TOTP 2FA, PBKDF2-SHA512, CSP nonce və rol əsaslı icazə sistemi.',
 
       projectsNum: '02 / Seçilmiş İşlər',
       projectsTitle: 'Digər Layihələr',
@@ -405,14 +397,12 @@
 
       aboutNum: '03 / Profil və Stack',
       aboutTitle: 'Haqqımda',
-      aboutP1: 'Azərbaycandan (Abşeron / Sumqayıt) olan 16 yaşlı Full-Stack .NET proqramçı və 10-cu sinif şagirdiyəm. Kompüter mühəndisliyi istiqamətinə hazırlaşır, paralel olaraq C++ ilə Respublika Fənn Olimpiadasına (RFO, İnformatika) çalışıram.',
+      aboutP1: 'Azərbaycandan olan 16 yaşlı Full-Stack .NET proqramçı və 10-cu sinif şagirdiyəm. Backend proqramlaşdırmaya fokuslanır və Kompüter mühəndisliyi istiqamətinə hazırlaşıram.',
       aboutP2: 'Son 3 ildə sadəcə demo layihələr yox, strukturlaşdırılmış və real iş görən sistemlər yazmağa fokuslanmışam. Bu işin mərkəzində canlıda işləyən <strong>Stoksy</strong> ERP platforması dayanır.',
       factLocation: 'Məkan',
-      factLocationVal: 'Abşeron / Sumqayıt, Azərbaycan',
+      factLocationVal: 'Azərbaycan',
       factEducation: 'Təhsil',
       factEducationVal: '10-cu sinif, Kompüter mühəndisliyi hədəfi',
-      factOlympiad: 'Alqoritmlər',
-      factOlympiadVal: 'RFO İnformatika (C++)',
       factLanguages: 'Dillər',
       factLanguagesVal: 'Azərbaycan (Ana dili), Türk (Sərbəst), İngilis (A2), Ərəb (B2-C1 Qrammatika)',
 
@@ -844,26 +834,37 @@
   });
 
   /* ------------------------------------------------------------------------
-     Subtle Crisp Winter Snowfall (Pure monochrome snow specks, no holiday)
+     Always-On Winter Snowfall + Live Snowdrift Accumulation (No UI Toggle)
      ------------------------------------------------------------------------ */
   const snowCanvas = $('#snowCanvas');
-  const snowBtn = $('#snowBtn');
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let snowOn = !reduced && storage.get('portfolio-snow') !== 'off';
   let rafId = null;
   let flakes = [];
-
-  function syncSnowBtn() {
-    document.documentElement.classList.toggle('snow-off', !snowOn);
-    snowBtn.setAttribute('aria-pressed', String(snowOn));
-  }
+  let drift = [];
+  let bins = 0;
 
   function initSnow() {
+    if (reduced) return;
     const ctx = snowCanvas.getContext('2d');
     if (!ctx) return;
 
     let w = 0;
     let h = 0;
+    const binSize = 8;
+    const maxDrift = 16;
+
+    function buildInitialDrift(count) {
+      const arr = new Float32Array(count);
+      for (let i = 0; i < count; i++) {
+        const t = i / Math.max(1, count - 1);
+        const wave =
+          Math.sin(t * Math.PI * 3.2) * 2.2 +
+          Math.cos(t * Math.PI * 7.5 + 1.1) * 1.3 +
+          3.4;
+        arr[i] = Math.max(1.5, wave);
+      }
+      return arr;
+    }
 
     function resize() {
       const dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -873,57 +874,101 @@
       snowCanvas.height = Math.floor(h * dpr);
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-      const count = Math.min(70, Math.max(28, Math.floor((w * h) / 24000)));
+      bins = Math.ceil(w / binSize) + 2;
+      drift = buildInitialDrift(bins);
+
+      const count = Math.min(92, Math.max(40, Math.floor((w * h) / 18000)));
       flakes = Array.from({ length: count }, () => ({
         x: Math.random() * w,
         y: Math.random() * h,
-        size: 1 + Math.random() * 1.8,
-        vy: 0.22 + Math.random() * 0.55,
-        vx: (Math.random() - 0.5) * 0.18,
+        size: 1.2 + Math.random() * 2.1,
+        vy: 0.32 + Math.random() * 0.72,
+        vx: (Math.random() - 0.5) * 0.22,
         phase: Math.random() * Math.PI * 2,
-        alpha: 0.16 + Math.random() * 0.36
+        alpha: 0.24 + Math.random() * 0.48
       }));
     }
 
+    function depositSnow(x, amount) {
+      const idx = Math.max(0, Math.min(bins - 1, Math.floor(x / binSize)));
+      if (drift[idx] < maxDrift) {
+        drift[idx] = Math.min(maxDrift, drift[idx] + amount);
+      }
+      if (idx > 0 && drift[idx] - drift[idx - 1] > 1.4) {
+        const move = (drift[idx] - drift[idx - 1]) * 0.28;
+        drift[idx] -= move;
+        drift[idx - 1] = Math.min(maxDrift, drift[idx - 1] + move);
+      }
+      if (idx < bins - 1 && drift[idx] - drift[idx + 1] > 1.4) {
+        const move = (drift[idx] - drift[idx + 1]) * 0.28;
+        drift[idx] -= move;
+        drift[idx + 1] = Math.min(maxDrift, drift[idx + 1] + move);
+      }
+    }
+
+    function drawDrift(isLight) {
+      ctx.beginPath();
+      ctx.moveTo(0, h);
+      for (let i = 0; i < bins; i++) {
+        const px = i * binSize;
+        const py = h - drift[i];
+        if (i === 0) {
+          ctx.lineTo(px, py);
+        } else {
+          const prevX = (i - 1) * binSize;
+          const prevY = h - drift[i - 1];
+          const midX = (prevX + px) * 0.5;
+          const midY = (prevY + py) * 0.5;
+          ctx.quadraticCurveTo(prevX, prevY, midX, midY);
+        }
+      }
+      ctx.lineTo(w, h);
+      ctx.closePath();
+
+      ctx.fillStyle = isLight ? 'rgba(255, 255, 255, 0.92)' : 'rgba(226, 236, 246, 0.85)';
+      ctx.fill();
+
+      ctx.strokeStyle = isLight ? 'rgba(130, 155, 180, 0.45)' : 'rgba(255, 255, 255, 0.35)';
+      ctx.lineWidth = 1;
+      ctx.stroke();
+    }
+
     function loop() {
-      if (!snowOn || document.hidden) {
+      if (document.hidden) {
         rafId = null;
         return;
       }
       ctx.clearRect(0, 0, w, h);
       const isLight = document.documentElement.classList.contains('light');
-      const rgb = isLight ? '72, 92, 114' : '228, 236, 245';
+      const rgb = isLight ? '72, 92, 114' : '232, 240, 248';
 
       for (let i = 0; i < flakes.length; i++) {
         const f = flakes[i];
-        f.phase += 0.007;
+        f.phase += 0.008;
         f.y += f.vy;
-        f.x += f.vx + Math.sin(f.phase) * 0.18;
+        f.x += f.vx + Math.sin(f.phase) * 0.22;
 
-        if (f.y > h + 4) {
+        const b = Math.max(0, Math.min(bins - 1, Math.floor(f.x / binSize)));
+        const floorY = h - (drift[b] || 0);
+
+        if (f.y >= floorY) {
+          depositSnow(f.x, 0.22);
           f.y = -4;
           f.x = Math.random() * w;
         }
         if (f.x > w + 4) f.x = -4;
         if (f.x < -4) f.x = w + 4;
 
-        ctx.fillStyle = `rgba(${rgb}, ${isLight ? f.alpha * 0.5 : f.alpha})`;
+        ctx.fillStyle = `rgba(${rgb}, ${isLight ? f.alpha * 0.55 : f.alpha})`;
         ctx.fillRect(f.x, f.y, f.size, f.size);
       }
 
+      drawDrift(isLight);
       rafId = requestAnimationFrame(loop);
     }
 
     function start() {
-      if (snowOn && !rafId && !document.hidden) rafId = requestAnimationFrame(loop);
-    }
-
-    function stop() {
-      if (rafId) {
-        cancelAnimationFrame(rafId);
-        rafId = null;
-      }
-      ctx.clearRect(0, 0, w, h);
+      if (!rafId && !document.hidden) rafId = requestAnimationFrame(loop);
     }
 
     resize();
@@ -939,15 +984,6 @@
       }
     });
 
-    snowBtn.addEventListener('click', () => {
-      snowOn = !snowOn;
-      storage.set('portfolio-snow', snowOn ? 'on' : 'off');
-      syncSnowBtn();
-      if (snowOn) start();
-      else stop();
-    });
-
-    syncSnowBtn();
     start();
   }
 
