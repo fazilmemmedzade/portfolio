@@ -3,18 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Fazil Məmmədzadə · Full-Stack .NET Developer</title>
-  <meta name="description" content="Fazil Məmmədzadə — Full-Stack .NET developer from Azerbaijan. Creator of Stoksy ERP & POS (.NET 10, ASP.NET Core, SQL Server, WPF, Docker).">
-  <meta name="theme-color" content="#040b16">
+  <title>Fazil Məmmədzadə, Full-Stack .NET Developer</title>
+  <meta name="description" content="Fazil Məmmədzadə, Full-Stack .NET developer from Azerbaijan. Creator of Stoksy ERP and POS (.NET 10, ASP.NET Core, SQL Server, WPF, Docker).">
+  <meta name="theme-color" content="#080a0d">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Fazil Məmmədzadə · Full-Stack .NET Developer">
-  <meta property="og:description" content="Creator of Stoksy ERP & POS. Building production .NET 10 backends, SQL Server architectures, and desktop/web software.">
+  <meta property="og:title" content="Fazil Məmmədzadə, Full-Stack .NET Developer">
+  <meta property="og:description" content="Creator of Stoksy ERP and POS. Building production .NET 10 systems, SQL Server backends, and Windows desktop tools.">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="./fm_logo.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 
   <script>
     try {
@@ -30,31 +30,26 @@
   <link rel="stylesheet" href="./assets/css/styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#main" data-i18n="skip">Skip to main content</a>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
   <div id="scrollProgress" aria-hidden="true"></div>
-
-  <!-- Winter Atmospheric Layer (Pure Winter Frost & Snow, No Holiday Motifs) -->
-  <div class="winter-backdrop" aria-hidden="true">
-    <div class="frost-grid"></div>
-  </div>
   <canvas id="snowCanvas" aria-hidden="true"></canvas>
 
-  <!-- Inline SVG Symbol Sprite -->
+  <!-- Inline Sharp SVG Sprite -->
   <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0" aria-hidden="true">
     <symbol id="fm-logo" viewBox="0 0 400 400">
       <path fill="currentColor" d="M70 72h143l-21 46H120v65h69l-21 46h-48v99H70z"/>
-      <path fill="#38bdf8" d="M204 180l47 48 68-110v210h-48V227l-20 34-47-47v114h-46V153z"/>
+      <path fill="#a6bed2" d="M204 180l47 48 68-110v210h-48V227l-20 34-47-47v114h-46V153z"/>
     </symbol>
     <symbol id="icon-snow" viewBox="0 0 24 24">
-      <path d="M12 2v20M4.93 4.93l14.14 14.14M2 12h20M4.93 19.07 19.07 4.93M9.5 4.5 12 7l2.5-2.5M9.5 19.5 12 17l2.5 2.5M4.5 9.5 7 12l-2.5 2.5M19.5 9.5 17 12l2.5 2.5"/>
+      <path d="M12 2v20M4.93 4.93l14.14 14.14M2 12h20M4.93 19.07 19.07 4.93"/>
     </symbol>
     <symbol id="icon-theme" viewBox="0 0 24 24">
-      <circle cx="12" cy="12" r="8"/>
+      <rect x="4" y="4" width="16" height="16"/>
       <path d="M12 4v16"/>
-      <path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/>
+      <rect x="12" y="4" width="8" height="16" fill="currentColor"/>
     </symbol>
     <symbol id="icon-menu" viewBox="0 0 24 24">
-      <path d="M4 6h16M4 12h16M4 18h16"/>
+      <path d="M3 6h18M3 12h18M3 18h18"/>
     </symbol>
     <symbol id="icon-arrow" viewBox="0 0 24 24">
       <path d="M7 17 17 7M8 7h9v9"/>
@@ -66,7 +61,7 @@
       <path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 19 4.77 5.07 5.07 0 0 0 18.91 1S17.73.65 15 2.48a13.38 13.38 0 0 0-7 0C5.27.65 4.09 1 4.09 1A5.07 5.07 0 0 0 4 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 8 18.13V22"/>
     </symbol>
     <symbol id="icon-terminal" viewBox="0 0 24 24">
-      <rect x="2" y="3" width="20" height="18" rx="3"/>
+      <rect x="3" y="4" width="18" height="16"/>
       <path d="m7 9 4 3-4 3m6 0h4"/>
     </symbol>
     <symbol id="icon-send" viewBox="0 0 24 24">
@@ -74,11 +69,11 @@
       <path d="M22 2 11 13"/>
     </symbol>
     <symbol id="icon-mail" viewBox="0 0 24 24">
-      <rect x="2" y="4" width="20" height="16" rx="2.5"/>
-      <path d="m22 7-10 6L2 7"/>
+      <rect x="2" y="4" width="20" height="16"/>
+      <path d="m22 6-10 7L2 6"/>
     </symbol>
     <symbol id="icon-instagram" viewBox="0 0 24 24">
-      <rect x="2" y="2" width="20" height="20" rx="5"/>
+      <rect x="3" y="3" width="18" height="18"/>
       <circle cx="12" cy="12" r="4"/>
       <path d="M17.5 6.5h.01"/>
     </symbol>
@@ -86,55 +81,12 @@
       <circle cx="12" cy="12" r="9"/>
       <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>
     </symbol>
-    <symbol id="icon-grid" viewBox="0 0 24 24">
-      <rect x="3" y="3" width="7" height="7" rx="1.5"/>
-      <rect x="14" y="3" width="7" height="7" rx="1.5"/>
-      <rect x="3" y="14" width="7" height="7" rx="1.5"/>
-      <rect x="14" y="14" width="7" height="7" rx="1.5"/>
-    </symbol>
-    <symbol id="icon-monitor" viewBox="0 0 24 24">
-      <rect x="2" y="3" width="20" height="14" rx="2"/>
-      <path d="M8 21h8M12 17v4"/>
-    </symbol>
-    <symbol id="icon-layers" viewBox="0 0 24 24">
-      <path d="m12 2 9 5-9 5-9-5 9-5Z"/>
-      <path d="m3 12 9 5 9-5M3 17l9 5 9-5"/>
-    </symbol>
-    <symbol id="icon-chart" viewBox="0 0 24 24">
-      <path d="M3 3v18h18"/>
-      <path d="m7 14 4-4 3 3 5-6"/>
-    </symbol>
-    <symbol id="icon-file" viewBox="0 0 24 24">
-      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-      <path d="M14 2v6h6M8 13h8M8 17h5"/>
-    </symbol>
-    <symbol id="icon-shield" viewBox="0 0 24 24">
-      <path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3Z"/>
-      <path d="m9 12 2 2 4-4"/>
-    </symbol>
-    <symbol id="icon-cloud" viewBox="0 0 24 24">
-      <path d="M17.5 19H7a4 4 0 0 1-.5-7.97A5.5 5.5 0 0 1 17.2 9a4.5 4.5 0 0 1 .3 10Z"/>
-    </symbol>
-    <symbol id="icon-server" viewBox="0 0 24 24">
-      <rect x="3" y="4" width="18" height="6" rx="2"/>
-      <rect x="3" y="14" width="18" height="6" rx="2"/>
-      <path d="M7 7h.01M7 17h.01"/>
-    </symbol>
-    <symbol id="icon-database" viewBox="0 0 24 24">
-      <ellipse cx="12" cy="5" rx="8" ry="3"/>
-      <path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/>
-      <path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/>
-    </symbol>
-    <symbol id="icon-layout" viewBox="0 0 24 24">
-      <rect x="3" y="3" width="18" height="18" rx="2"/>
-      <path d="M3 9h18M9 21V9"/>
-    </symbol>
     <symbol id="icon-zoom" viewBox="0 0 24 24">
       <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
     </symbol>
     <symbol id="icon-copy" viewBox="0 0 24 24">
-      <rect x="9" y="9" width="13" height="13" rx="2"/>
-      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+      <rect x="9" y="9" width="12" height="12"/>
+      <path d="M5 15H3V3h12v2"/>
     </symbol>
     <symbol id="icon-close" viewBox="0 0 24 24">
       <path d="M18 6 6 18M6 6l12 12"/>
@@ -147,539 +99,328 @@
     </symbol>
   </svg>
 
-  <!-- Header -->
-  <header class="site-header">
-    <div class="wrap nav-bar">
-      <a class="brand" href="#home" aria-label="Fazil Məmmədzadə">
-        <span class="brand-mark" aria-hidden="true">
-          <svg><use href="#fm-logo"/></svg>
-        </span>
-        <span>Fazil Məmmədzadə</span>
-      </a>
-
-      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
-        <a href="#home" data-i18n="navHome">Home</a>
-        <a href="#stoksy" class="nav-stoksy">
-          <span class="nav-stoksy-dot" aria-hidden="true"></span>
-          <span data-i18n="navStoksy">Stoksy ERP</span>
+  <div class="page-frame">
+    <!-- Header -->
+    <header class="site-header">
+      <div class="wrap nav-bar">
+        <a class="brand" href="#home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg><use href="#fm-logo"/></svg>
+          </span>
+          <span>Fazil Məmmədzadə</span>
         </a>
-        <a href="#about" data-i18n="navAbout">About</a>
-        <a href="#skills" data-i18n="navSkills">Skills</a>
-        <a href="#projects" data-i18n="navProjects">Projects</a>
-        <a href="#certificates" data-i18n="navCerts">Certificates</a>
-        <a href="#contact" data-i18n="navContact">Contact</a>
-      </nav>
 
-      <div class="nav-controls">
-        <div class="lang-switch" role="group" aria-label="Language">
-          <button id="enBtn" type="button" aria-pressed="true">EN</button>
-          <button id="azBtn" type="button" aria-pressed="false">AZ</button>
-        </div>
+        <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+          <a href="#stoksy" class="nav-stoksy" data-i18n="navStoksy">Stoksy ERP</a>
+          <a href="#projects" data-i18n="navProjects">Projects</a>
+          <a href="#about" data-i18n="navAbout">About</a>
+          <a href="#certificates" data-i18n="navCerts">Certificates</a>
+          <a href="#contact" data-i18n="navContact">Contact</a>
+        </nav>
 
-        <button class="ctrl-btn" id="snowBtn" type="button" aria-pressed="true" data-i18n-aria="snowLabel" aria-label="Toggle snow effect" title="Winter Snow">
-          <svg class="icon" aria-hidden="true"><use href="#icon-snow"/></svg>
-        </button>
-
-        <button class="ctrl-btn" id="themeBtn" type="button" aria-pressed="false" data-i18n-aria="themeLabel" aria-label="Toggle light and dark theme" title="Theme">
-          <svg class="icon" aria-hidden="true"><use href="#icon-theme"/></svg>
-        </button>
-
-        <button class="ctrl-btn menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="navLinks" data-i18n-aria="menuLabel" aria-label="Toggle navigation menu">
-          <svg class="icon" aria-hidden="true"><use href="#icon-menu"/></svg>
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <main id="main">
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-      <div class="wrap hero-grid">
-        <div class="reveal">
-          <div class="status-pill">
-            <span class="pulse-dot" aria-hidden="true"></span>
-            <span data-i18n="heroStatus">Full-Stack .NET Developer · Azerbaijan</span>
+        <div class="nav-controls">
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button id="enBtn" type="button" aria-pressed="true">EN</button>
+            <button id="azBtn" type="button" aria-pressed="false">AZ</button>
           </div>
-
-          <h1 class="hero-title">
-            <span class="hero-greeting" data-i18n="heroGreeting">Hello, I am</span>
-            <span class="hero-name">Fazil Məmmədzadə</span>
-          </h1>
-
-          <p class="hero-lead" data-i18n-html="heroLead">
-            I build production-grade business software, cloud APIs, and desktop applications with <strong>C#</strong>, <strong>.NET 10</strong>, <strong>ASP.NET Core</strong>, and <strong>SQL Server</strong>. Creator of <strong>Stoksy</strong>, a live multi-tenant ERP & POS platform.
-          </p>
-
-          <div class="hero-actions">
-            <a href="#stoksy" class="btn btn-stoksy">
-              <span data-i18n="heroCtaStoksy">Explore Stoksy ERP</span>
-              <svg class="icon" style="width:16px;height:16px" aria-hidden="true"><use href="#icon-arrow"/></svg>
-            </a>
-            <a href="#projects" class="btn btn-primary" data-i18n="heroCtaProjects">Other Projects</a>
-            <a href="#contact" class="btn btn-ghost" data-i18n="heroCtaContact">Get in Touch</a>
-          </div>
-
-          <div class="hero-socials">
-            <a class="social-pill" href="https://github.com/fazilmemmedzade" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-              <svg class="icon" aria-hidden="true"><use href="#icon-github"/></svg>
-            </a>
-            <a class="social-pill" href="https://orbiterm.dev/u/Fazil/9019" target="_blank" rel="noopener noreferrer" aria-label="Orbiterm">
-              <svg class="icon" aria-hidden="true"><use href="#icon-terminal"/></svg>
-            </a>
-            <a class="social-pill" href="https://t.me/fazil_memmedzade" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
-              <svg class="icon" aria-hidden="true"><use href="#icon-send"/></svg>
-            </a>
-            <a class="social-pill" href="mailto:fazilmmmdzad48@gmail.com" aria-label="Email">
-              <svg class="icon" aria-hidden="true"><use href="#icon-mail"/></svg>
-            </a>
-            <a class="social-pill" href="https://www.instagram.com/fazil_memmedzade/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-              <svg class="icon" aria-hidden="true"><use href="#icon-instagram"/></svg>
-            </a>
-            <span class="winter-season-badge">
-              <svg class="icon" style="width:13px;height:13px" aria-hidden="true"><use href="#icon-snow"/></svg>
-              <span data-i18n="winterEdition">Winter Edition</span>
-            </span>
-          </div>
-        </div>
-
-        <div class="hero-panel reveal" style="--d:0.12s">
-          <div class="code-window" aria-hidden="true">
-            <div class="code-topbar">
-              <div class="code-dots"><i></i><i></i><i></i></div>
-              <span class="code-tab">StoksyHost.cs</span>
-              <span>.NET 10</span>
-            </div>
-<pre class="code-body"><span class="ln">01</span><span class="kw">var</span> builder = <span class="tp">WebApplication</span>.<span class="fn">CreateBuilder</span>(args);
-<span class="ln">02</span>
-<span class="ln">03</span>builder.Services
-<span class="ln">04</span>    .<span class="fn">AddStoksyDb</span>(<span class="str">"SqlServer"</span>)
-<span class="ln">05</span>    .<span class="fn">AddMultiTenantSecurity</span>(opt =&gt; opt.Totp2FA = <span class="kw">true</span>)
-<span class="ln">06</span>    .<span class="fn">AddPosGatewayMtls</span>()
-<span class="ln">07</span>    .<span class="fn">AddLocalization</span>(<span class="str">"az"</span>, <span class="str">"en"</span>, <span class="str">"ru"</span>, <span class="str">"tr"</span>);
-<span class="ln">08</span>
-<span class="ln">09</span><span class="kw">var</span> app = builder.<span class="fn">Build</span>();
-<span class="ln">10</span>app.<span class="fn">UseCspNonce</span>().<span class="fn">UseRateLimiter</span>();
-<span class="ln">11</span>app.<span class="fn">MapErpEndpoints</span>();
-<span class="ln">12</span>app.<span class="fn">Run</span>(); <span class="cm">// https://stoksyerp.com</span><span class="code-caret"></span></pre>
-          </div>
-
-          <div class="hero-metrics">
-            <div class="metric-chip">
-              <strong data-i18n="metricExpNum">3+ yrs</strong>
-              <span data-i18n="metricExpLabel">Hands-on .NET &amp; Web</span>
-            </div>
-            <a class="metric-chip metric-stoksy" href="https://stoksyerp.com" target="_blank" rel="noopener noreferrer">
-              <strong data-i18n="metricLiveNum">LIVE</strong>
-              <span data-i18n="metricLiveLabel">stoksyerp.com in Cloud</span>
-            </a>
-            <div class="metric-chip">
-              <strong data-i18n="metricTestsNum">174+</strong>
-              <span data-i18n="metricTestsLabel">Automated ERP Tests</span>
-            </div>
-          </div>
+          <button class="ctrl-btn" id="snowBtn" type="button" aria-pressed="true" data-i18n-aria="snowLabel" aria-label="Toggle snow" title="Snow">
+            <svg class="icon" aria-hidden="true"><use href="#icon-snow"/></svg>
+          </button>
+          <button class="ctrl-btn" id="themeBtn" type="button" aria-pressed="false" data-i18n-aria="themeLabel" aria-label="Toggle color theme" title="Theme">
+            <svg class="icon" aria-hidden="true"><use href="#icon-theme"/></svg>
+          </button>
+          <button class="ctrl-btn menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="navLinks" data-i18n-aria="menuLabel" aria-label="Toggle menu">
+            <svg class="icon" aria-hidden="true"><use href="#icon-menu"/></svg>
+          </button>
         </div>
       </div>
+    </header>
 
-      <!-- Subtle Arctic Mountain Silhouette -->
-      <svg class="hero-ridge" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true">
-        <defs>
-          <linearGradient id="ridgeGrad1" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
-            <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
-          </linearGradient>
-          <linearGradient id="ridgeGrad2" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#94c5f8" stop-opacity="0.10"/>
-            <stop offset="100%" stop-color="#94c5f8" stop-opacity="0"/>
-          </linearGradient>
-        </defs>
-        <path fill="url(#ridgeGrad2)" d="M0 160 L0 112 L190 52 L380 105 L610 34 L860 98 L1080 44 L1290 92 L1440 58 L1440 160 Z"/>
-        <path fill="url(#ridgeGrad1)" d="M0 160 L0 132 L260 76 L510 124 L760 64 L1020 118 L1240 72 L1440 108 L1440 160 Z"/>
-      </svg>
-    </section>
+    <main id="main">
+      <!-- Hero -->
+      <section class="hero" id="home">
+        <div class="wrap">
+          <div class="hero-top">
+            <div>
+              <p class="hero-meta-line" data-i18n="heroMeta">Full-Stack .NET Developer, Azerbaijan</p>
+              <h1 class="hero-title">Fazil<br>Məmmədzadə</h1>
+            </div>
 
-    <!-- STOKSY FLAGSHIP SHOWCASE (Distinct, Branded, Interactive) -->
-    <section class="stoksy-section" id="stoksy" aria-labelledby="stoksyHeading">
-      <div class="wrap">
-        <div class="stoksy-shell reveal">
-          <div class="stoksy-top">
-            <div class="stoksy-brand-wrap">
-              <div class="stoksy-logo-box">
-                <img src="./assets/stoksy/logo-white.png" alt="Stoksy Logo" width="44" height="44">
+            <div class="hero-side">
+              <p class="hero-lead" data-i18n-html="heroLead">
+                Building production business software, cloud APIs, and desktop systems with <strong>C#</strong>, <strong>.NET 10</strong>, and <strong>SQL Server</strong>. Creator of <strong>Stoksy</strong>.
+              </p>
+              <div class="hero-actions">
+                <a href="#stoksy" class="btn btn-solid" data-i18n="heroCtaStoksy">Inspect Stoksy ERP</a>
+                <a href="#contact" class="btn btn-outline" data-i18n="heroCtaContact">Get in Touch</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-index has-crosshair">
+            <a class="hero-cell cell-stoksy" href="#stoksy">
+              <span class="hero-cell-num">01</span>
+              <span class="hero-cell-label" data-i18n="cell1Label">Flagship product</span>
+              <span class="hero-cell-val" data-i18n="cell1Val">Stoksy ERP (Live)</span>
+            </a>
+            <div class="hero-cell">
+              <span class="hero-cell-num">02</span>
+              <span class="hero-cell-label" data-i18n="cell2Label">Core stack</span>
+              <span class="hero-cell-val" data-i18n="cell2Val">C#, .NET 10, SQL Server</span>
+            </div>
+            <div class="hero-cell">
+              <span class="hero-cell-num">03</span>
+              <span class="hero-cell-label" data-i18n="cell3Label">Engineering</span>
+              <span class="hero-cell-val" data-i18n="cell3Val">3+ years, 174+ tests</span>
+            </div>
+            <div class="hero-cell">
+              <span class="hero-cell-num">04</span>
+              <span class="hero-cell-label" data-i18n="cell4Label">Background</span>
+              <span class="hero-cell-val" data-i18n="cell4Val">16 y/o, RFO C++ prep</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- STOKSY FLAGSHIP BAND -->
+      <section class="stoksy-band" id="stoksy" aria-labelledby="stoksyHeading">
+        <div class="wrap">
+          <div class="stoksy-header">
+            <div class="stoksy-identity">
+              <div class="stoksy-mark">
+                <img src="./assets/stoksy/logo-white.png" alt="Stoksy Logo" width="42" height="42">
               </div>
               <div>
-                <div class="stoksy-badges">
-                  <span class="stoksy-flagship-tag" data-i18n="stoksyFlagship">FLAGSHIP PRODUCT</span>
-                  <span class="stoksy-live-pill">
-                    <span class="pulse-dot" aria-hidden="true"></span>
-                    <span data-i18n="stoksyLive">LIVE PRODUCTION</span>
-                  </span>
-                </div>
-                <div class="stoksy-title-row">
-                  <h2 id="stoksyHeading">STOKSY ERP &amp; POS</h2>
-                  <span class="stoksy-domain">stoksyerp.com</span>
-                </div>
-                <p class="stoksy-summary" data-i18n="stoksySummary">
-                  A complete multi-tenant Cloud & Offline LAN ERP, POS, CRM, and HR platform engineered from scratch on .NET 10, EF Core 10, SQL Server, WPF Desktop POS, and Docker Compose with Caddy SSL.
+                <p class="stoksy-kicker" data-i18n="stoksyKicker">Flagship production system, stoksyerp.com</p>
+                <h2 class="stoksy-heading" id="stoksyHeading">STOKSY ERP &amp; POS</h2>
+                <p class="stoksy-lead" data-i18n="stoksyLead">
+                  Multi-tenant Cloud and Offline LAN ERP, POS, CRM, and HR platform engineered from scratch on .NET 10, EF Core 10, SQL Server, WPF Desktop POS, and Docker Compose with Caddy SSL.
                 </p>
               </div>
             </div>
 
-            <div class="stoksy-cta-group">
+            <div class="stoksy-cta-col">
               <a class="btn btn-stoksy" href="https://stoksyerp.com" target="_blank" rel="noopener noreferrer">
-                <svg class="icon" style="width:17px;height:17px" aria-hidden="true"><use href="#icon-globe"/></svg>
-                <span data-i18n="stoksyVisit">Visit stoksyerp.com</span>
-                <svg class="icon" style="width:15px;height:15px" aria-hidden="true"><use href="#icon-arrow"/></svg>
+                <span data-i18n="stoksyVisit">Open stoksyerp.com</span>
+                <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg>
               </a>
-              <span class="stoksy-meta-note" data-i18n="stoksyMeta">Cloud (Madrid VPS) · Offline LAN Installer · 4 Languages</span>
+              <span class="stoksy-deploy-note" data-i18n="stoksyDeploy">Madrid VPS Cloud, Offline LAN Installer, 4 Languages</span>
             </div>
           </div>
 
-          <!-- Interactive Multi-Screen Showcase -->
-          <div class="stoksy-showcase">
-            <div class="stoksy-tabs-bar">
-              <div class="stoksy-tabs" id="stoksyTabs" role="tablist" aria-label="Stoksy application views"></div>
-              <span class="stoksy-zoom-hint">
-                <svg class="icon" style="width:14px;height:14px" aria-hidden="true"><use href="#icon-zoom"/></svg>
-                <span data-i18n="stoksyZoomHint">Click any screen to zoom</span>
-              </span>
-            </div>
+          <!-- Interactive 6-View Architectural Workbench -->
+          <div class="stoksy-workbench">
+            <div class="stoksy-rail" id="stoksyRail" role="tablist" aria-label="Stoksy screenshots"></div>
 
             <div class="stoksy-stage">
-              <!-- Desktop App Browser Frame -->
-              <div class="stoksy-browser">
-                <div class="browser-chrome">
-                  <div class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></div>
-                  <div class="browser-url" id="stoksyBrowserUrl">app.stoksyerp.com/Dashboard</div>
-                  <button class="browser-expand" id="stoksyExpandBtn" type="button">
+              <div class="stage-bar">
+                <span class="stage-route" id="stoksyRoute">app.stoksyerp.com/Dashboard</span>
+                <div class="stage-actions">
+                  <span id="stoksyCounter">01 / 06</span>
+                  <button class="stage-zoom-btn" id="stoksyZoomBtn" type="button">
                     <svg class="icon" style="width:13px;height:13px" aria-hidden="true"><use href="#icon-zoom"/></svg>
-                    <span data-i18n="stoksyExpand">Zoom</span>
+                    <span data-i18n="stoksyZoom">Fullscreen</span>
                   </button>
                 </div>
-
-                <div class="browser-viewport" id="stoksyViewport" role="button" tabindex="0" aria-label="Open Stoksy screenshot fullscreen">
-                  <img id="stoksyMainImg" src="./assets/stoksy/en/dashboard.webp" alt="Stoksy ERP Dashboard" width="1280" height="800">
-                </div>
-
-                <div class="screen-caption-bar">
-                  <div>
-                    <strong id="stoksyCaptionTitle">Executive ERP Dashboard</strong>
-                    <span id="stoksyCaptionDesc">Real-time net profit margin, expense ratio, cash flow KPIs, and sales trend analytics.</span>
-                  </div>
-                  <span class="screen-step-count" id="stoksyStepCount">01 / 05</span>
-                </div>
               </div>
 
-              <!-- Mobile Responsive ERP Frame -->
-              <div class="stoksy-phone-card">
-                <button class="phone-frame" id="stoksyPhoneBtn" type="button" aria-label="Inspect Stoksy mobile view">
-                  <div class="phone-notch" aria-hidden="true"></div>
-                  <div class="phone-screen">
-                    <img id="stoksyMobileImg" loading="lazy" src="./assets/stoksy/en/mobile-dashboard.webp" alt="Stoksy Mobile Dashboard" width="390" height="844">
-                  </div>
-                </button>
-                <span class="phone-label" data-i18n="stoksyMobileLabel">Mobile Web ERP · 4 Languages</span>
+              <div class="stage-viewport" id="stoksyViewport" role="button" tabindex="0" aria-label="Inspect Stoksy screenshot fullscreen">
+                <img id="stoksyMainImg" src="./assets/stoksy/en/dashboard.webp" alt="Stoksy Executive Dashboard">
               </div>
             </div>
           </div>
 
-          <!-- Architecture Pillars -->
-          <div class="stoksy-pillars">
-            <article class="pillar-card">
-              <div class="pillar-icon"><svg class="icon" aria-hidden="true"><use href="#icon-layers"/></svg></div>
-              <h3 data-i18n="pillar1Title">Multi-Tenant ERP &amp; 4 Languages</h3>
-              <p data-i18n="pillar1Desc">Full AZ, EN, RU, and TR localization covering Sales, Warehouse, Stock Counts, Finance, Debts, HR, Branches, and SuperAdmin billing.</p>
-            </article>
-            <article class="pillar-card">
-              <div class="pillar-icon"><svg class="icon" aria-hidden="true"><use href="#icon-cloud"/></svg></div>
-              <h3 data-i18n="pillar2Title">Hybrid Cloud &amp; Offline LAN</h3>
-              <p data-i18n="pillar2Desc">Deployed on Ubuntu 24.04 VPS with 5 Docker services + Caddy SSL, alongside a standalone Windows Inno Setup offline installer.</p>
-            </article>
-            <article class="pillar-card">
-              <div class="pillar-icon"><svg class="icon" aria-hidden="true"><use href="#icon-monitor"/></svg></div>
-              <h3 data-i18n="pillar3Title">WPF POS &amp; mTLS Gateway</h3>
-              <p data-i18n="pillar3Desc">Dedicated .NET 10 Windows POS terminal paired with certificate-pinned PosGateway and an isolated Chromium PDF printing engine.</p>
-            </article>
-            <article class="pillar-card">
-              <div class="pillar-icon"><svg class="icon" aria-hidden="true"><use href="#icon-shield"/></svg></div>
-              <h3 data-i18n="pillar4Title">Security &amp; Quality Audited</h3>
-              <p data-i18n="pillar4Desc">Hardened against OWASP Top 10:2025 / ASVS 5.0 with TOTP 2FA, PBKDF2-SHA512 hashing, CSP nonces, RBAC, and 174+ passing tests.</p>
-            </article>
+          <!-- 4 Architectural Spec Columns -->
+          <div class="stoksy-specs">
+            <div class="spec-col">
+              <h3 data-i18n="spec1Title">Modules &amp; 4 Languages</h3>
+              <p data-i18n="spec1Desc">Sales, POS, Warehouse, Stock Counts, Finance, Debts, HR, Branches, and SuperAdmin billing in AZ, EN, RU, and TR.</p>
+            </div>
+            <div class="spec-col">
+              <h3 data-i18n="spec2Title">Hybrid Cloud &amp; LAN</h3>
+              <p data-i18n="spec2Desc">Running live on Ubuntu 24.04 VPS (5 Docker services, Caddy SSL) alongside a standalone Windows Inno Setup offline installer.</p>
+            </div>
+            <div class="spec-col">
+              <h3 data-i18n="spec3Title">Desktop POS &amp; PDF</h3>
+              <p data-i18n="spec3Desc">.NET 10 WPF retail terminal connected via certificate-pinned mTLS PosGateway, plus an isolated Chromium PDF engine.</p>
+            </div>
+            <div class="spec-col">
+              <h3 data-i18n="spec4Title">Security &amp; Testing</h3>
+              <p data-i18n="spec4Desc">Hardened for OWASP Top 10:2025 / ASVS 5.0 with TOTP 2FA, PBKDF2-SHA512, CSP nonces, RBAC, and 174+ passing Release tests.</p>
+            </div>
           </div>
 
-          <div class="stoksy-stack-row" aria-label="Stoksy technologies">
-            <span class="stoksy-chip">.NET 10</span>
-            <span class="stoksy-chip">ASP.NET Core MVC &amp; API</span>
-            <span class="stoksy-chip">EF Core 10</span>
-            <span class="stoksy-chip">SQL Server 2022</span>
-            <span class="stoksy-chip">WPF POS Desktop</span>
-            <span class="stoksy-chip">mTLS PosGateway</span>
-            <span class="stoksy-chip">Docker Compose</span>
-            <span class="stoksy-chip">Caddy SSL</span>
-            <span class="stoksy-chip">Chromium PDF</span>
-            <span class="stoksy-chip">TOTP 2FA</span>
-            <span class="stoksy-chip">Inno Setup</span>
+          <div class="stoksy-tech-bar" aria-label="Stoksy stack">
+            <span>.NET 10</span>
+            <span>ASP.NET Core</span>
+            <span>EF Core 10</span>
+            <span>SQL Server 2022</span>
+            <span>WPF POS</span>
+            <span>mTLS PosGateway</span>
+            <span>Docker Compose</span>
+            <span>Caddy SSL</span>
+            <span>Chromium PDF</span>
+            <span>TOTP 2FA</span>
+            <span>Inno Setup</span>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- About Bento Section -->
-    <section class="section" id="about">
-      <div class="wrap">
-        <div class="section-header reveal">
-          <div>
-            <div class="section-kicker" data-i18n="aboutKicker">About Me</div>
-            <h2 class="section-title" data-i18n="aboutTitle">Engineering real products early</h2>
-          </div>
-        </div>
-
-        <div class="about-bento">
-          <div class="frost-card about-story reveal">
+      <!-- Selected Projects -->
+      <section class="section" id="projects">
+        <div class="wrap">
+          <div class="sec-head">
             <div>
+              <p class="sec-num" data-i18n="projectsNum">02 / Selected Work</p>
+              <h2 class="sec-title" data-i18n="projectsTitle">Other Projects</h2>
+              <p class="sec-sub" data-i18n="projectsSub">Web applications, AI tools, and Windows desktop utilities built alongside Stoksy.</p>
+            </div>
+            <a class="sec-action" href="https://github.com/fazilmemmedzade?tab=repositories" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="allRepos">All GitHub Repos</span>
+              <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg>
+            </a>
+          </div>
+
+          <div class="filter-strip" role="group" aria-label="Filter projects">
+            <button class="filter-btn" type="button" data-filter="all" aria-pressed="true" data-i18n="filterAll">All</button>
+            <button class="filter-btn" type="button" data-filter="dotnet" aria-pressed="false" data-i18n="filterDotnet">.NET &amp; Web</button>
+            <button class="filter-btn" type="button" data-filter="desktop" aria-pressed="false" data-i18n="filterDesktop">Desktop</button>
+            <button class="filter-btn" type="button" data-filter="ai" aria-pressed="false" data-i18n="filterAi">AI &amp; React</button>
+          </div>
+
+          <div class="projects-ledger" id="projectsLedger"></div>
+        </div>
+      </section>
+
+      <!-- About & Technical Matrix -->
+      <section class="section" id="about">
+        <div class="wrap">
+          <div class="sec-head">
+            <div>
+              <p class="sec-num" data-i18n="aboutNum">03 / Profile &amp; Stack</p>
+              <h2 class="sec-title" data-i18n="aboutTitle">About Me</h2>
+            </div>
+          </div>
+
+          <div class="monograph">
+            <div class="bio-copy">
               <p data-i18n="aboutP1">
-                I am a 16-year-old Full-Stack .NET developer and 10th-grade student from Azerbaijan (Sumgayit / Absheron), preparing for a future in Computer Engineering while competing in Informatics Olympiad (RFO, C++) preparation.
+                I am a 16-year-old Full-Stack .NET developer and 10th-grade student from Azerbaijan (Sumgayit / Absheron), aiming for Computer Engineering while preparing for the National Informatics Olympiad (RFO, C++).
               </p>
               <p data-i18n-html="aboutP2">
-                Over the last 3 years, I have focused on going beyond toy demos to ship structured, maintainable systems. My flagship work, <strong>Stoksy</strong>, handles real-world retail, warehouse, debt, and multi-branch operations in production.
+                Over the past 3 years, I have focused on shipping maintainable, structured production systems rather than throwaway demos. <strong>Stoksy</strong> is the center of that work, covering real retail, warehouse, and multi-branch operations.
               </p>
+
+              <dl class="facts-table">
+                <div class="fact-row">
+                  <dt data-i18n="factLocation">Location</dt>
+                  <dd data-i18n="factLocationVal">Absheron / Sumgayit, Azerbaijan</dd>
+                </div>
+                <div class="fact-row">
+                  <dt data-i18n="factEducation">Education</dt>
+                  <dd data-i18n="factEducationVal">Grade 10, Computer Engineering track</dd>
+                </div>
+                <div class="fact-row">
+                  <dt data-i18n="factOlympiad">Algorithms</dt>
+                  <dd data-i18n="factOlympiadVal">RFO Informatics (C++)</dd>
+                </div>
+                <div class="fact-row">
+                  <dt data-i18n="factLanguages">Languages</dt>
+                  <dd data-i18n="factLanguagesVal">Azerbaijani (Native), Turkish (Fluent), English (A2), Arabic (B2-C1 Grammar)</dd>
+                </div>
+              </dl>
             </div>
 
-            <div class="lang-badges" aria-label="Spoken languages">
-              <span class="lang-badge"><span data-i18n="langAz">Azerbaijani</span> <b data-i18n="langAzLvl">Native</b></span>
-              <span class="lang-badge"><span data-i18n="langTr">Turkish</span> <b data-i18n="langTrLvl">Fluent</b></span>
-              <span class="lang-badge"><span data-i18n="langEn">English</span> <b data-i18n="langEnLvl">Technical / A2</b></span>
-              <span class="lang-badge"><span data-i18n="langAr">Arabic</span> <b data-i18n="langArLvl">Grammar B2-C1</b></span>
+            <div class="stack-ledger" id="stackLedger"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Certificates -->
+      <section class="section" id="certificates">
+        <div class="wrap">
+          <div class="sec-head">
+            <div>
+              <p class="sec-num" data-i18n="certsNum">04 / Credentials</p>
+              <h2 class="sec-title" data-i18n="certsTitle">Certificates</h2>
             </div>
           </div>
 
-          <div class="about-stats-grid reveal" style="--d:0.1s">
-            <div class="frost-card stat-card">
-              <small data-i18n="stat1Label">Location</small>
-              <strong data-i18n="stat1Val">Azerbaijan</strong>
-              <span data-i18n="stat1Sub">Absheron / Sumgayit</span>
-            </div>
-            <div class="frost-card stat-card">
-              <small data-i18n="stat2Label">Education &amp; Goal</small>
-              <strong data-i18n="stat2Val">Grade 10</strong>
-              <span data-i18n="stat2Sub">Computer Engineering track</span>
-            </div>
-            <div class="frost-card stat-card">
-              <small data-i18n="stat3Label">Algorithms</small>
-              <strong data-i18n="stat3Val">RFO · C++</strong>
-              <span data-i18n="stat3Sub">Informatics Olympiad prep</span>
-            </div>
-            <div class="frost-card stat-card">
-              <small data-i18n="stat4Label">Core Focus</small>
-              <strong data-i18n="stat4Val">.NET 10</strong>
-              <span data-i18n="stat4Sub">Backend, ERP &amp; Desktop</span>
-            </div>
-          </div>
+          <div class="cert-ledger" id="certLedger"></div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Skills Matrix -->
-    <section class="section" id="skills">
-      <div class="wrap">
-        <div class="section-header reveal">
-          <div>
-            <div class="section-kicker" data-i18n="skillsKicker">Tech Stack</div>
-            <h2 class="section-title" data-i18n="skillsTitle">Technologies &amp; tools I build with</h2>
-            <p class="section-subtitle" data-i18n="skillsSubtitle">From multi-layered ASP.NET Core backends and SQL Server schemas to WPF desktop terminals and Dockerized Linux deployments.</p>
-          </div>
-        </div>
+      <!-- Contact -->
+      <section class="section" id="contact">
+        <div class="wrap contact-grid">
+          <div class="contact-left">
+            <p class="sec-num" data-i18n="contactNum">05 / Contact</p>
+            <h2 data-i18n="contactTitle">Get in touch</h2>
+            <p data-i18n="contactText">Open to technical feedback on Stoksy, .NET architecture discussions, and engineering collaborations.</p>
 
-        <div class="skills-grid" id="skillsGrid"></div>
-      </div>
-    </section>
-
-    <!-- Other Projects -->
-    <section class="section" id="projects">
-      <div class="wrap">
-        <div class="section-header reveal">
-          <div>
-            <div class="section-kicker" data-i18n="projectsKicker">More Work</div>
-            <h2 class="section-title" data-i18n="projectsTitle">Selected projects</h2>
-            <p class="section-subtitle" data-i18n="projectsSubtitle">Web applications, AI utilities, and Windows desktop tools built alongside Stoksy.</p>
-          </div>
-          <a class="section-link" href="https://github.com/fazilmemmedzade?tab=repositories" target="_blank" rel="noopener noreferrer">
-            <span data-i18n="allRepos">All GitHub Repos</span>
-            <svg class="icon" style="width:15px;height:15px" aria-hidden="true"><use href="#icon-arrow"/></svg>
-          </a>
-        </div>
-
-        <div class="filter-bar reveal" role="group" aria-label="Filter projects">
-          <button class="filter-btn" type="button" data-filter="all" aria-pressed="true" data-i18n="filterAll">All</button>
-          <button class="filter-btn" type="button" data-filter="dotnet" aria-pressed="false" data-i18n="filterDotnet">.NET &amp; Web</button>
-          <button class="filter-btn" type="button" data-filter="desktop" aria-pressed="false" data-i18n="filterDesktop">Desktop</button>
-          <button class="filter-btn" type="button" data-filter="ai" aria-pressed="false" data-i18n="filterAi">AI &amp; React</button>
-        </div>
-
-        <div class="projects-grid" id="projectsGrid"></div>
-      </div>
-    </section>
-
-    <!-- Engineering Capabilities & Workflow -->
-    <section class="section" id="expertise">
-      <div class="wrap">
-        <div class="section-header reveal">
-          <div>
-            <div class="section-kicker" data-i18n="expKicker">Capabilities</div>
-            <h2 class="section-title" data-i18n="expTitle">Engineering focus &amp; workflow</h2>
-          </div>
-        </div>
-
-        <div class="expertise-grid">
-          <article class="frost-card exp-card reveal">
-            <span class="exp-num" data-i18n="exp1Tag">01 / BACKEND &amp; ARCHITECTURE</span>
-            <h3 data-i18n="exp1Title">ASP.NET Core &amp; Business Logic</h3>
-            <p data-i18n="exp1Desc">Designing clean layered APIs, multi-tenant authorization, TOTP 2FA authentication, audit trails, and reliable financial calculations.</p>
-            <div class="exp-stack">C# · .NET 10 · Web API · MVC · JWT · 2FA</div>
-          </article>
-
-          <article class="frost-card exp-card reveal" style="--d:0.08s">
-            <span class="exp-num" data-i18n="exp2Tag">02 / DATA &amp; INFRASTRUCTURE</span>
-            <h3 data-i18n="exp2Title">SQL Server &amp; Linux Deployment</h3>
-            <p data-i18n="exp2Desc">Schema design with EF Core &amp; Dapper, automated backups, Docker Compose orchestration, Caddy HTTPS, and zero-warning releases.</p>
-            <div class="exp-stack">SQL Server · EF Core · Docker · Ubuntu · Caddy</div>
-          </article>
-
-          <article class="frost-card exp-card reveal" style="--d:0.16s">
-            <span class="exp-num" data-i18n="exp3Tag">03 / INTERFACES &amp; DESKTOP</span>
-            <h3 data-i18n="exp3Title">Web UI &amp; WPF Applications</h3>
-            <p data-i18n="exp3Desc">Responsive multi-language interfaces in HTML/CSS/JS and React, plus high-speed Windows desktop tools in WPF and WinForms.</p>
-            <div class="exp-stack">WPF · WinForms · React 18 · HTML/CSS/JS</div>
-          </article>
-        </div>
-
-        <div class="workflow-strip">
-          <div class="wf-step reveal">
-            <b>01</b>
-            <h4 data-i18n="wf1t">Architecture</h4>
-            <p data-i18n="wf1">Model business rules, edge cases, and database relations cleanly before writing code.</p>
-          </div>
-          <div class="wf-step reveal" style="--d:0.06s">
-            <b>02</b>
-            <h4 data-i18n="wf2t">Implementation</h4>
-            <p data-i18n="wf2">Build strongly typed APIs, services, and responsive UI with clear boundaries.</p>
-          </div>
-          <div class="wf-step reveal" style="--d:0.12s">
-            <b>03</b>
-            <h4 data-i18n="wf3t">Hardening &amp; Tests</h4>
-            <p data-i18n="wf3">Verify security controls, permissions, and automated test coverage.</p>
-          </div>
-          <div class="wf-step reveal" style="--d:0.18s">
-            <b>04</b>
-            <h4 data-i18n="wf4t">Production &amp; Polish</h4>
-            <p data-i18n="wf4">Ship to Linux VPS / installers and refine performance from real feedback.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Certificates -->
-    <section class="section" id="certificates">
-      <div class="wrap">
-        <div class="section-header reveal">
-          <div>
-            <div class="section-kicker" data-i18n="certKicker">Credentials</div>
-            <h2 class="section-title" data-i18n="certTitle">Certificates &amp; continuous learning</h2>
-          </div>
-        </div>
-
-        <div class="cert-grid" id="certGrid"></div>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section class="section" id="contact">
-      <div class="wrap">
-        <div class="frost-card contact-box reveal">
-          <div class="contact-copy">
-            <div class="section-kicker" data-i18n="contactKicker">Contact</div>
-            <h2 data-i18n="contactTitle">Let’s build something solid</h2>
-            <p data-i18n="contactText">Open to technical feedback on Stoksy, .NET engineering discussions, collaborations, and developer connections.</p>
-            <div class="email-copy-row">
+            <div class="email-bar">
               <code>fazilmmmdzad48@gmail.com</code>
-              <button class="copy-btn" id="copyEmailBtn" type="button">
+              <button id="copyEmailBtn" type="button">
                 <svg class="icon" style="width:14px;height:14px" aria-hidden="true"><use href="#icon-copy"/></svg>
                 <span data-i18n="copyEmail">Copy</span>
               </button>
             </div>
           </div>
 
-          <div class="contact-links-grid">
-            <a class="contact-tile tile-stoksy" href="https://stoksyerp.com" target="_blank" rel="noopener noreferrer">
+          <div class="contact-list">
+            <a class="contact-row row-stoksy" href="https://stoksyerp.com" target="_blank" rel="noopener noreferrer">
               <svg class="icon" aria-hidden="true"><use href="#icon-globe"/></svg>
-              <div class="contact-tile-text">
-                <strong>Stoksy ERP</strong>
-                <span>stoksyerp.com</span>
-              </div>
-              <svg class="icon tile-arrow" aria-hidden="true"><use href="#icon-arrow"/></svg>
+              <strong>Stoksy ERP</strong>
+              <span>stoksyerp.com</span>
+              <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg>
             </a>
-
-            <a class="contact-tile" href="https://github.com/fazilmemmedzade" target="_blank" rel="noopener noreferrer">
+            <a class="contact-row" href="https://github.com/fazilmemmedzade" target="_blank" rel="noopener noreferrer">
               <svg class="icon" aria-hidden="true"><use href="#icon-github"/></svg>
-              <div class="contact-tile-text">
-                <strong>GitHub</strong>
-                <span>@fazilmemmedzade</span>
-              </div>
-              <svg class="icon tile-arrow" aria-hidden="true"><use href="#icon-arrow"/></svg>
+              <strong>GitHub</strong>
+              <span>github.com/fazilmemmedzade</span>
+              <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg>
             </a>
-
-            <a class="contact-tile" href="https://orbiterm.dev/u/Fazil/9019" target="_blank" rel="noopener noreferrer">
+            <a class="contact-row" href="https://orbiterm.dev/u/Fazil/9019" target="_blank" rel="noopener noreferrer">
               <svg class="icon" aria-hidden="true"><use href="#icon-terminal"/></svg>
-              <div class="contact-tile-text">
-                <strong>Orbiterm</strong>
-                <span>Fazil #9019</span>
-              </div>
-              <svg class="icon tile-arrow" aria-hidden="true"><use href="#icon-arrow"/></svg>
+              <strong>Orbiterm</strong>
+              <span>Fazil #9019</span>
+              <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg>
             </a>
-
-            <a class="contact-tile" href="https://t.me/fazil_memmedzade" target="_blank" rel="noopener noreferrer">
+            <a class="contact-row" href="https://t.me/fazil_memmedzade" target="_blank" rel="noopener noreferrer">
               <svg class="icon" aria-hidden="true"><use href="#icon-send"/></svg>
-              <div class="contact-tile-text">
-                <strong>Telegram</strong>
-                <span>@fazil_memmedzade</span>
-              </div>
-              <svg class="icon tile-arrow" aria-hidden="true"><use href="#icon-arrow"/></svg>
+              <strong>Telegram</strong>
+              <span>@fazil_memmedzade</span>
+              <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg>
             </a>
-
-            <a class="contact-tile" href="https://www.instagram.com/fazil_memmedzade/" target="_blank" rel="noopener noreferrer">
+            <a class="contact-row" href="https://www.instagram.com/fazil_memmedzade/" target="_blank" rel="noopener noreferrer">
               <svg class="icon" aria-hidden="true"><use href="#icon-instagram"/></svg>
-              <div class="contact-tile-text">
-                <strong>Instagram</strong>
-                <span>@fazil_memmedzade</span>
-              </div>
-              <svg class="icon tile-arrow" aria-hidden="true"><use href="#icon-arrow"/></svg>
+              <strong>Instagram</strong>
+              <span>@fazil_memmedzade</span>
+              <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg>
             </a>
-
-            <a class="contact-tile" href="mailto:fazilmmmdzad48@gmail.com">
+            <a class="contact-row" href="mailto:fazilmmmdzad48@gmail.com">
               <svg class="icon" aria-hidden="true"><use href="#icon-mail"/></svg>
-              <div class="contact-tile-text">
-                <strong>Email</strong>
-                <span>fazilmmmdzad48@gmail.com</span>
-              </div>
-              <svg class="icon tile-arrow" aria-hidden="true"><use href="#icon-arrow"/></svg>
+              <strong>Email</strong>
+              <span>fazilmmmdzad48@gmail.com</span>
+              <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg>
             </a>
           </div>
         </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-row">
+        <span>© <span id="year">2026</span> Fazil Məmmədzadə</span>
+        <a class="back-top" href="#home">
+          <span data-i18n="backTop">Top</span>
+          <svg class="icon" style="width:14px;height:14px" aria-hidden="true"><use href="#icon-up"/></svg>
+        </a>
       </div>
-    </section>
-  </main>
+    </footer>
+  </div>
 
-  <footer class="site-footer">
-    <div class="wrap footer-row">
-      <span>© <span id="year">2026</span> Fazil Məmmədzadə</span>
-      <span data-i18n="footerNote">Crafted in an Arctic Winter palette · Zero frameworks, pure HTML/CSS/JS.</span>
-      <a class="back-top" href="#home">
-        <span data-i18n="backTop">Back to top</span>
-        <svg class="icon" style="width:14px;height:14px" aria-hidden="true"><use href="#icon-up"/></svg>
-      </a>
-    </div>
-  </footer>
-
-  <!-- Accessible Lightbox Modal -->
+  <!-- Sharp Lightbox Modal -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="lbTitle">
     <div class="lightbox-dialog">
       <div class="lightbox-head">
@@ -691,7 +432,7 @@
           <button class="lb-btn" id="lbNext" type="button" aria-label="Next image">
             <svg class="icon" aria-hidden="true"><use href="#icon-right"/></svg>
           </button>
-          <button class="lb-btn" id="lbClose" type="button" aria-label="Close preview">
+          <button class="lb-btn" id="lbClose" type="button" aria-label="Close">
             <svg class="icon" aria-hidden="true"><use href="#icon-close"/></svg>
           </button>
         </div>
