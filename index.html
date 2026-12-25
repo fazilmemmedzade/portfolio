@@ -1,438 +1,710 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Fazil Məmmədzadə — Full-Stack .NET Developer</title>
-<meta name="description" content="Fazil Məmmədzadə — backend-focused full-stack .NET developer. C#, ASP.NET Core, SQL Server and web applications.">
-<meta name="theme-color" content="#06111f">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Fazil Məmmədzadə — Full-Stack .NET Developer">
-<meta property="og:description" content="C#, ASP.NET Core, SQL Server, practical web apps and APIs.">
-<meta name="twitter:card" content="summary">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400'%3E%3Crect width='400' height='400' rx='70' fill='%2306111f'/%3E%3Cpath fill='%23F5F9FF' d='M70 72h143l-21 46H120v65h69l-21 46h-48v99H70z'/%3E%3Cpath fill='%231686FF' d='M204 180l47 48 68-110v210h-48V227l-20 34-47-47v114h-46V153z'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<script>
-/* Apply saved theme before paint: no flash */
-try{if(localStorage.getItem('portfolio-theme')==='light')document.documentElement.classList.add('light')}catch(e){}
-</script>
-<style>
-:root{--bg:#06111f;--panel:#09192b;--panel2:#0c2036;--text:#f5f9ff;--muted:#a4b8d1;--blue:#1686ff;--blue-soft:#74b9fa;--line:#1b3957;--shadow:rgba(0,0,0,.3);--tag-bg:#102943;--tag-line:#20415e;--tag-text:#b6d0ed;--ease:cubic-bezier(.16,1,.3,1)}
-html.light{--bg:#f4f8fc;--panel:#fff;--panel2:#eaf3fd;--text:#11283e;--muted:#516b86;--blue:#0869d1;--blue-soft:#0869d1;--line:#d4e3f1;--shadow:rgba(20,45,80,.12);--tag-bg:#e8f2fc;--tag-line:#c9ddf1;--tag-text:#27527d}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:90px;color-scheme:dark}
-html.light{color-scheme:light}
-body{margin:0;background:var(--bg);color:var(--text);font:15px/1.6 'DM Sans',system-ui,sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-button{font:inherit;cursor:pointer;color:inherit}
-::selection{background:var(--blue);color:#fff}
-a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
-.skip{position:absolute;left:-999px;top:8px;background:var(--blue);color:#fff;padding:8px 14px;border-radius:4px;z-index:100}
-.skip:focus{left:8px}
-.wrap{max-width:1240px;margin:auto;padding:0 40px}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fazil Məmmədzadə · Full-Stack .NET Developer</title>
+  <meta name="description" content="Fazil Məmmədzadə — Full-Stack .NET developer from Azerbaijan. Creator of Stoksy ERP & POS (.NET 10, ASP.NET Core, SQL Server, WPF, Docker).">
+  <meta name="theme-color" content="#040b16">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Fazil Məmmədzadə · Full-Stack .NET Developer">
+  <meta property="og:description" content="Creator of Stoksy ERP & POS. Building production .NET 10 backends, SQL Server architectures, and desktop/web software.">
+  <meta name="twitter:card" content="summary_large_image">
 
-/* Progress bar */
-#progress{position:fixed;top:0;left:0;height:2px;width:0;background:var(--blue);z-index:60}
+  <link rel="icon" href="./fm_logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
 
-/* Header */
-header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
-.nav{height:74px;display:flex;align-items:center;gap:32px}
-.brand{display:flex;align-items:center;gap:12px;font-weight:700;white-space:nowrap}
-.fm-mark{width:40px;height:40px;flex-shrink:0}
-.navlinks{display:flex;gap:30px;margin:auto}
-.navlinks a{font-size:13px;color:var(--muted);padding:6px 0;border-bottom:2px solid transparent;transition:color .25s,border-color .25s}
-.navlinks a:hover{color:var(--text)}
-.navlinks a.active{color:var(--blue);border-color:var(--blue)}
-.nav-actions{display:flex;align-items:center;gap:10px}
-.lang{display:flex;border:1px solid var(--line);border-radius:5px;overflow:hidden}
-.lang button{background:none;border:0;padding:6px 10px;font-size:12px;color:var(--muted)}
-.lang button[aria-pressed=true]{background:var(--blue);color:#fff}
-.icon-btn{width:36px;height:36px;display:grid;place-items:center;background:none;color:var(--muted);border:1px solid var(--line);border-radius:5px;transition:color .2s,border-color .2s}
-.icon-btn:hover{color:var(--blue);border-color:var(--blue)}
-.icon-btn svg{width:18px;height:18px}
-.github-btn{display:inline-flex;gap:6px;align-items:center;padding:8px 16px;border:1px solid var(--line);border-radius:5px;font-size:13px;transition:background .2s,border-color .2s}
-.github-btn:hover{background:var(--panel2);border-color:var(--blue)}
-.menu-btn{display:none}
+  <script>
+    try {
+      if (localStorage.getItem('portfolio-theme') === 'light') {
+        document.documentElement.classList.add('light');
+      }
+      if (localStorage.getItem('portfolio-snow') === 'off') {
+        document.documentElement.classList.add('snow-off');
+      }
+    } catch (e) {}
+  </script>
 
-/* Icons */
-.i{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
-
-/* Hero */
-.hero{position:relative;overflow:hidden}
-.grid-bg{position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(to right,rgba(58,126,196,.09) 1px,transparent 1px),linear-gradient(to bottom,rgba(58,126,196,.09) 1px,transparent 1px);background-size:70px 70px;mask-image:linear-gradient(90deg,transparent 15%,#000 100%)}
-.hero .glow{position:absolute;width:520px;height:520px;right:-120px;top:-120px;background:radial-gradient(circle,rgba(22,134,255,.2),transparent 65%);pointer-events:none}
-.hero>.wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:55px;align-items:center;min-height:580px;padding-top:56px;padding-bottom:64px}
-.eyebrow{display:inline-flex;align-items:center;gap:10px;font:500 11px 'JetBrains Mono',monospace;letter-spacing:.17em;text-transform:uppercase;color:var(--blue-soft)}
-.eyebrow:before{content:'';width:8px;height:8px;border-radius:50%;background:#3ddc97;box-shadow:0 0 0 0 rgba(61,220,151,.6);animation:pulse 2s infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(61,220,151,0)}100%{box-shadow:0 0 0 0 rgba(61,220,151,0)}}
-.hero h1{font-size:clamp(42px,4.4vw,68px);line-height:1.1;letter-spacing:-.05em;margin:18px 0}
-.hero h1 .grad{background:linear-gradient(110deg,#9fd4ff,#1686ff);-webkit-background-clip:text;background-clip:text;color:transparent}
-html.light .hero h1 .grad{background-image:linear-gradient(110deg,#0869d1,#0a4a94)}
-.hero p{color:var(--muted);font-size:16px;max-width:590px;margin:0 0 26px}
-.buttons{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-flex;gap:10px;align-items:center;justify-content:center;padding:12px 22px;border:1px solid var(--blue);border-radius:5px;background:var(--blue);color:#fff;font-weight:600;font-size:13px;transition:transform .28s var(--ease),box-shadow .28s,background .25s}
-.btn:hover{transform:translateY(-3px);box-shadow:0 10px 25px rgba(22,134,255,.28)}
-.btn.outline{background:transparent;border-color:var(--line);color:var(--text)}
-.btn.outline:hover{background:var(--panel2);border-color:var(--blue);box-shadow:none}
-.socials{display:flex;gap:12px;margin-top:26px}
-.socials a{height:40px;width:40px;display:grid;place-items:center;border:1px solid var(--line);border-radius:5px;color:var(--muted);transition:color .2s,border-color .2s,transform .28s var(--ease)}
-.socials a:hover{color:var(--blue);border-color:var(--blue);transform:translateY(-3px)}
-
-/* Code editor */
-.editor{background:#071526;border:1px solid #2a4a6b;border-radius:8px;overflow:hidden;box-shadow:0 24px 70px var(--shadow);transition:transform .35s var(--ease),border-color .3s}
-.editor:hover{transform:translateY(-5px);border-color:var(--blue)}
-.editor-bar{height:44px;border-bottom:1px solid #243f5c;display:flex;align-items:center;gap:7px;padding:0 16px;color:#c1d3e6;font:11px 'JetBrains Mono',monospace}
-.dot{height:10px;width:10px;border-radius:50%;background:#ff746e}.dot:nth-child(2){background:#ffd46e}.dot:nth-child(3){background:#7fda8a}
-.tab{margin-left:15px;padding:12px 17px;border-left:1px solid #243f5c;border-right:1px solid #243f5c;background:#0c2036}
-.editor pre{margin:0;padding:18px 20px 22px;color:#c7d9ef;font:12px/1.95 'JetBrains Mono',monospace;overflow:auto}
-.num{color:#5c7a9b;user-select:none;margin-right:14px}.kw{color:#d897d6}.method{color:#75baff}
-.caret{display:inline-block;width:7px;height:14px;background:#75baff;vertical-align:middle;margin-left:2px;animation:blink 1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
-
-/* Sections */
-.section{padding:84px 0;border-top:1px solid var(--line)}
-.section-alt{background:var(--panel)}
-.section-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:30px;gap:20px}
-.section-head h2{font-size:15px;text-transform:uppercase;letter-spacing:.12em;font-weight:600;margin:0}
-.section-head h2:before{content:'';display:inline-block;width:25px;height:3px;background:var(--blue);vertical-align:middle;margin-right:16px}
-.section-head>a{display:inline-flex;gap:6px;align-items:center;font-size:12px;color:var(--blue);transition:transform .25s var(--ease)}
-.section-head>a:hover{transform:translateX(4px)}
-
-/* About */
-.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
-.about-grid p{font-size:15px;color:var(--muted);max-width:640px;margin:0}
-.facts{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
-.fact{border:1px solid var(--line);background:var(--panel);border-radius:5px;padding:12px 16px;min-width:140px;transition:border-color .25s,transform .3s var(--ease)}
-.fact:hover{border-color:var(--blue);transform:translateY(-4px)}
-.fact small{display:block;color:var(--muted);font-size:11px}.fact strong{font-size:13px}
-.about-visual{min-height:260px;background:linear-gradient(135deg,var(--panel2),var(--bg));border:1px solid var(--line);border-radius:6px;display:grid;place-items:center;position:relative;overflow:hidden}
-.about-visual:before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 45px,rgba(43,113,188,.07) 46px 47px)}
-.about-visual .fm-mark{width:140px;height:140px;position:relative;animation:float 6s ease-in-out infinite;filter:drop-shadow(0 6px 24px rgba(22,134,255,.25))}
-.about-visual span{position:absolute;bottom:16px;right:18px;font:11px 'JetBrains Mono',monospace;color:var(--blue-soft)}
-@keyframes float{50%{transform:translateY(-9px)}}
-
-/* Tech */
-.tech-section{background:color-mix(in srgb,var(--panel) 60%,transparent);padding:44px 0}
-.tech-label{text-align:center;font:500 11px 'JetBrains Mono',monospace;letter-spacing:.2em;color:var(--muted);margin-bottom:26px}
-.tech-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:8px}
-.tech{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;min-height:102px;padding:12px 4px;font-size:11px;color:var(--muted);border:1px solid transparent;border-radius:5px;transition:background .25s,border-color .25s,color .25s}
-.tech:hover{background:var(--panel2);border-color:var(--line);color:var(--text)}
-.tech-logo{width:44px;height:44px;display:grid;place-items:center}
-.tech-logo img{width:38px;height:38px;object-fit:contain;filter:grayscale(1) brightness(.85);transition:filter .3s,transform .35s var(--ease)}
-html.light .tech-logo img{filter:grayscale(1) brightness(.6)}
-.tech:hover .tech-logo img{filter:none;transform:translateY(-4px) scale(1.12)}
-.tech-fallback{font-weight:700;color:var(--blue-soft)}
-
-/* Projects */
-.projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.project{display:flex;flex-direction:column;min-width:0;border:1px solid var(--line);border-radius:6px;background:var(--panel);padding:12px;transition:transform .35s var(--ease),border-color .3s,box-shadow .35s}
-.project:hover{transform:translateY(-8px);border-color:var(--blue);box-shadow:0 22px 42px var(--shadow)}
-.project-image{height:190px;overflow:hidden;background:linear-gradient(135deg,#102842,#081727);border:1px solid var(--line);border-radius:4px;position:relative}
-.project-image img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) brightness(.7);transition:filter .5s,transform .5s var(--ease)}
-.project:hover .project-image img{filter:none;transform:scale(1.05)}
-.image-fallback{position:absolute;inset:0;display:none;align-items:center;justify-content:center;font-size:12px;color:#b8d0e7}
-.project-image.failed img{display:none}.project-image.failed .image-fallback{display:flex}
-.project h3{font-size:17px;margin:16px 4px 6px}
-.project p{font-size:13px;line-height:1.6;color:var(--muted);margin:0 4px 14px;flex:1}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 4px}
-.tags span{font-size:11px;color:var(--tag-text);background:var(--tag-bg);border:1px solid var(--tag-line);border-radius:4px;padding:3px 8px;transition:border-color .2s,transform .25s var(--ease)}
-.tags span:hover{border-color:var(--blue);transform:translateY(-2px)}
-.project-links{display:flex;gap:16px;margin:16px 4px 4px;font-size:13px;color:var(--blue);font-weight:500}
-.project-links a:hover{text-decoration:underline}
-
-/* Expertise */
-.expertise-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.expertise-card{border:1px solid var(--line);padding:28px;background:var(--panel);border-radius:6px;transition:transform .35s var(--ease),border-color .3s,box-shadow .35s}
-.section-alt .expertise-card{background:var(--bg)}
-.expertise-card:hover{transform:translateY(-8px);border-color:var(--blue);box-shadow:0 22px 42px var(--shadow)}
-.expertise-card small,.certificate-info small{font:11px 'JetBrains Mono',monospace;color:var(--blue)}
-.expertise-card h3{font-size:20px;margin:18px 0 10px}
-.expertise-card p{font-size:14px;color:var(--muted);min-height:78px;margin:0 0 16px}
-.expertise-card>span{display:block;border-top:1px solid var(--line);padding-top:14px;font-size:12px;color:var(--blue-soft)}
-
-/* Workflow */
-.workflow-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;counter-reset:s}
-.workflow-card{border-top:2px solid var(--line);padding:22px 0;position:relative}
-.workflow-card:before{content:'';position:absolute;top:-2px;left:0;width:0;height:2px;background:var(--blue);transition:width .9s var(--ease) .2s}
-.workflow-card.visible:before{width:48px}
-.workflow-card b{color:var(--blue);font:12px 'JetBrains Mono',monospace}
-.workflow-card h3{font-size:19px;margin:18px 0 8px}
-.workflow-card p{font-size:14px;color:var(--muted);margin:0}
-
-/* Certificates */
-.certificate-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.certificate-card{min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:6px;overflow:hidden;transition:transform .35s var(--ease),border-color .3s,box-shadow .35s}
-.certificate-card:hover{transform:translateY(-8px);border-color:var(--blue);box-shadow:0 22px 42px var(--shadow)}
-.certificate-preview{display:flex;align-items:center;justify-content:center;aspect-ratio:1.43;background:#e6edf5;padding:12px;overflow:hidden;border-bottom:1px solid var(--line)}
-.certificate-preview img{width:100%;height:100%;object-fit:contain;filter:grayscale(1) brightness(.8);transition:filter .5s,transform .5s var(--ease)}
-.certificate-card:hover .certificate-preview img{filter:none;transform:scale(1.04)}
-.certificate-unavailable{color:#26445e;font-size:13px;text-align:center}
-.certificate-info{padding:20px}
-.certificate-info h3{font-size:17px;margin:10px 0 14px}
-.certificate-info>a{font-size:13px;color:var(--blue);font-weight:500}
-.certificate-info>a:hover{text-decoration:underline}
-
-/* Contact */
-.contact p{font-size:15px;color:var(--muted);max-width:620px;margin:0}
-.contact-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
-.contact-row a{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);background:var(--panel);padding:13px 22px;border-radius:5px;min-width:160px;font-size:13px;transition:border-color .2s,background .2s,transform .28s var(--ease)}
-.contact-row a .i{color:var(--blue)}
-.contact-row a:hover{border-color:var(--blue);background:var(--panel2);transform:translateY(-4px)}
-.contact-row a .arrow{margin-left:auto;width:15px;height:15px;color:var(--muted)}
-footer{padding:26px 0;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
-footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;align-items:center}
-.to-top{display:inline-flex;gap:6px;align-items:center;color:var(--blue)}
-
-/* Reveal */
-.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s var(--ease),transform .7s var(--ease);transition-delay:var(--d,0s)}
-.reveal.visible{opacity:1;transform:none}
-
-/* Responsive */
-@media(max-width:1100px){.wrap{padding:0 26px}.hero>.wrap{gap:28px}.tech-grid{grid-template-columns:repeat(6,1fr)}.navlinks{gap:18px}}
-@media(max-width:900px){.projects,.expertise-grid,.certificate-grid{grid-template-columns:repeat(2,1fr)}.workflow-grid{grid-template-columns:repeat(2,1fr)}.about-grid{grid-template-columns:1fr}}
-@media(max-width:760px){
- .wrap{padding:0 20px}.nav{height:66px;gap:12px}.fm-mark{width:34px;height:34px}.brand span{font-size:13px}
- .navlinks{display:none;position:absolute;left:0;right:0;top:66px;padding:20px 24px;background:var(--panel);border-bottom:1px solid var(--line);flex-direction:column;gap:14px}
- .navlinks.open{display:flex}
- .nav-actions{margin-left:auto}.github-btn{display:none}.menu-btn{display:grid}
- .hero>.wrap{grid-template-columns:1fr;min-height:0;padding-top:44px}
- .editor pre{font-size:10.5px}.tech-grid{grid-template-columns:repeat(4,1fr)}
- .section{padding:58px 0}
-}
-@media(max-width:600px){.projects,.expertise-grid,.certificate-grid{grid-template-columns:1fr}.tech-grid{grid-template-columns:repeat(3,1fr)}.expertise-card p{min-height:0}.workflow-grid{grid-template-columns:1fr;gap:0}.hero h1{font-size:38px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
-</style>
+  <link rel="stylesheet" href="./assets/css/styles.css">
 </head>
 <body>
-<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
-<div id="progress"></div>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to main content</a>
+  <div id="scrollProgress" aria-hidden="true"></div>
 
-<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0" aria-hidden="true">
-<symbol id="logo" viewBox="0 0 400 400"><path fill="#F5F9FF" d="M70 72h143l-21 46H120v65h69l-21 46h-48v99H70z"/><path fill="#1686FF" d="M204 180l47 48 68-110v210h-48V227l-20 34-47-47v114h-46V153z"/></symbol>
-<symbol id="instagram" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
-<symbol id="terminal" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="2"/><path d="m6 9 4 3-4 3m7 0h5"/></symbol>
-<symbol id="send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></symbol>
-<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
-<symbol id="github" viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 19 4.77 5.07 5.07 0 0 0 18.91 1S17.73.65 15 2.48a13.38 13.38 0 0 0-7 0C5.27.65 4.09 1 4.09 1A5.07 5.07 0 0 0 4 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 8 18.13V22"/></symbol>
-<symbol id="arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol>
-<symbol id="up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7M12 19V5"/></symbol>
-<symbol id="menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
-<symbol id="theme" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18" /><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></symbol>
-</svg>
-
-<header>
-<div class="wrap nav">
- <a class="brand" href="#home" aria-label="Fazil Məmmədzadə — home"><svg class="fm-mark" aria-hidden="true"><use href="#logo"/></svg><span>Fazil Məmmədzadə</span></a>
- <nav class="navlinks" id="navlinks" aria-label="Main">
-  <a href="#home" data-i18n="navHome">Home</a>
-  <a href="#about" data-i18n="navAbout">About</a>
-  <a href="#skills" data-i18n="navSkills">Skills</a>
-  <a href="#projects" data-i18n="navProjects">Projects</a>
-  <a href="#certificates" data-i18n="navCerts">Certificates</a>
-  <a href="#contact" data-i18n="navContact">Contact</a>
- </nav>
- <div class="nav-actions">
-  <div class="lang" role="group" aria-label="Language"><button id="enBtn" aria-pressed="true">EN</button><button id="azBtn" aria-pressed="false">AZ</button></div>
-  <button class="icon-btn" id="themeBtn" aria-label="Toggle color theme"><svg class="i" aria-hidden="true"><use href="#theme"/></svg></button>
-  <a class="github-btn" href="https://github.com/fazilmemmedzade" target="_blank" rel="noopener">GitHub <svg class="i" style="width:14px;height:14px" aria-hidden="true"><use href="#arrow"/></svg></a>
-  <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navlinks"><svg class="i" aria-hidden="true"><use href="#menu"/></svg></button>
- </div>
-</div>
-</header>
-
-<main id="main">
-<section class="hero" id="home">
- <div class="grid-bg"></div><div class="glow"></div>
- <div class="wrap">
-  <div class="reveal">
-   <div class="eyebrow" data-i18n="role">Full-Stack .NET Developer</div>
-   <h1><span data-i18n="hello">Hello, I'm</span><br><span class="grad">Fazil Məmmədzadə</span></h1>
-   <p data-i18n="intro">I'm a developer from Azerbaijan focused on C#, ASP.NET Core, SQL Server, and building practical web applications, APIs, and business software.</p>
-   <div class="buttons">
-    <a href="#projects" class="btn" data-i18n="viewWork">View My Work →</a>
-    <a href="#contact" class="btn outline" data-i18n="contactMe">Contact Me</a>
-   </div>
-   <div class="socials">
-    <a href="https://orbiterm.dev/u/Fazil/9019" target="_blank" rel="noopener" aria-label="Orbiterm"><svg class="i"><use href="#terminal"/></svg></a>
-    <a href="https://github.com/fazilmemmedzade" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i"><use href="#github"/></svg></a>
-    <a href="https://t.me/fazil_memmedzade" target="_blank" rel="noopener" aria-label="Telegram"><svg class="i"><use href="#send"/></svg></a>
-    <a href="mailto:fazilmmmdzad48@gmail.com" aria-label="Email"><svg class="i"><use href="#mail"/></svg></a>
-    <a href="https://www.instagram.com/fazil_memmedzade/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="i"><use href="#instagram"/></svg></a>
-   </div>
+  <!-- Winter Atmospheric Layer (Pure Winter Frost & Snow, No Holiday Motifs) -->
+  <div class="winter-backdrop" aria-hidden="true">
+    <div class="frost-grid"></div>
   </div>
-  <div class="editor reveal" style="--d:.12s" aria-hidden="true">
-   <div class="editor-bar"><i class="dot"></i><i class="dot"></i><i class="dot"></i><span class="tab">Program.cs</span></div>
-<pre><span class="num">01</span><span class="kw">using</span> Microsoft.AspNetCore.Builder;
-<span class="num">02</span><span class="kw">using</span> Microsoft.Extensions.DependencyInjection;
-<span class="num">03</span><span class="kw">using</span> Microsoft.Extensions.Hosting;
-<span class="num">04</span>
-<span class="num">05</span><span class="kw">var</span> builder = WebApplication.<span class="method">CreateBuilder</span>(args);
-<span class="num">06</span>builder.Services.<span class="method">AddControllers</span>();
-<span class="num">07</span>builder.Services.<span class="method">AddEndpointsApiExplorer</span>();
-<span class="num">08</span>builder.Services.<span class="method">AddSwaggerGen</span>();
-<span class="num">09</span>
-<span class="num">10</span><span class="kw">var</span> app = builder.<span class="method">Build</span>();
-<span class="num">11</span>app.<span class="method">UseSwagger</span>();
-<span class="num">12</span>app.<span class="method">UseSwaggerUI</span>();
-<span class="num">13</span>app.<span class="method">MapControllers</span>();
-<span class="num">14</span>app.<span class="method">Run</span>();<span class="caret"></span></pre>
+  <canvas id="snowCanvas" aria-hidden="true"></canvas>
+
+  <!-- Inline SVG Symbol Sprite -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0" aria-hidden="true">
+    <symbol id="fm-logo" viewBox="0 0 400 400">
+      <path fill="currentColor" d="M70 72h143l-21 46H120v65h69l-21 46h-48v99H70z"/>
+      <path fill="#38bdf8" d="M204 180l47 48 68-110v210h-48V227l-20 34-47-47v114h-46V153z"/>
+    </symbol>
+    <symbol id="icon-snow" viewBox="0 0 24 24">
+      <path d="M12 2v20M4.93 4.93l14.14 14.14M2 12h20M4.93 19.07 19.07 4.93M9.5 4.5 12 7l2.5-2.5M9.5 19.5 12 17l2.5 2.5M4.5 9.5 7 12l-2.5 2.5M19.5 9.5 17 12l2.5 2.5"/>
+    </symbol>
+    <symbol id="icon-theme" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="8"/>
+      <path d="M12 4v16"/>
+      <path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/>
+    </symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24">
+      <path d="M4 6h16M4 12h16M4 18h16"/>
+    </symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24">
+      <path d="M7 17 17 7M8 7h9v9"/>
+    </symbol>
+    <symbol id="icon-up" viewBox="0 0 24 24">
+      <path d="m5 12 7-7 7 7M12 19V5"/>
+    </symbol>
+    <symbol id="icon-github" viewBox="0 0 24 24">
+      <path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 19 4.77 5.07 5.07 0 0 0 18.91 1S17.73.65 15 2.48a13.38 13.38 0 0 0-7 0C5.27.65 4.09 1 4.09 1A5.07 5.07 0 0 0 4 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 8 18.13V22"/>
+    </symbol>
+    <symbol id="icon-terminal" viewBox="0 0 24 24">
+      <rect x="2" y="3" width="20" height="18" rx="3"/>
+      <path d="m7 9 4 3-4 3m6 0h4"/>
+    </symbol>
+    <symbol id="icon-send" viewBox="0 0 24 24">
+      <path d="m22 2-7 20-4-9-9-4Z"/>
+      <path d="M22 2 11 13"/>
+    </symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24">
+      <rect x="2" y="4" width="20" height="16" rx="2.5"/>
+      <path d="m22 7-10 6L2 7"/>
+    </symbol>
+    <symbol id="icon-instagram" viewBox="0 0 24 24">
+      <rect x="2" y="2" width="20" height="20" rx="5"/>
+      <circle cx="12" cy="12" r="4"/>
+      <path d="M17.5 6.5h.01"/>
+    </symbol>
+    <symbol id="icon-globe" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"/>
+      <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>
+    </symbol>
+    <symbol id="icon-grid" viewBox="0 0 24 24">
+      <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+      <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+      <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+      <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+    </symbol>
+    <symbol id="icon-monitor" viewBox="0 0 24 24">
+      <rect x="2" y="3" width="20" height="14" rx="2"/>
+      <path d="M8 21h8M12 17v4"/>
+    </symbol>
+    <symbol id="icon-layers" viewBox="0 0 24 24">
+      <path d="m12 2 9 5-9 5-9-5 9-5Z"/>
+      <path d="m3 12 9 5 9-5M3 17l9 5 9-5"/>
+    </symbol>
+    <symbol id="icon-chart" viewBox="0 0 24 24">
+      <path d="M3 3v18h18"/>
+      <path d="m7 14 4-4 3 3 5-6"/>
+    </symbol>
+    <symbol id="icon-file" viewBox="0 0 24 24">
+      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+      <path d="M14 2v6h6M8 13h8M8 17h5"/>
+    </symbol>
+    <symbol id="icon-shield" viewBox="0 0 24 24">
+      <path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3Z"/>
+      <path d="m9 12 2 2 4-4"/>
+    </symbol>
+    <symbol id="icon-cloud" viewBox="0 0 24 24">
+      <path d="M17.5 19H7a4 4 0 0 1-.5-7.97A5.5 5.5 0 0 1 17.2 9a4.5 4.5 0 0 1 .3 10Z"/>
+    </symbol>
+    <symbol id="icon-server" viewBox="0 0 24 24">
+      <rect x="3" y="4" width="18" height="6" rx="2"/>
+      <rect x="3" y="14" width="18" height="6" rx="2"/>
+      <path d="M7 7h.01M7 17h.01"/>
+    </symbol>
+    <symbol id="icon-database" viewBox="0 0 24 24">
+      <ellipse cx="12" cy="5" rx="8" ry="3"/>
+      <path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/>
+      <path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/>
+    </symbol>
+    <symbol id="icon-layout" viewBox="0 0 24 24">
+      <rect x="3" y="3" width="18" height="18" rx="2"/>
+      <path d="M3 9h18M9 21V9"/>
+    </symbol>
+    <symbol id="icon-zoom" viewBox="0 0 24 24">
+      <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+    </symbol>
+    <symbol id="icon-copy" viewBox="0 0 24 24">
+      <rect x="9" y="9" width="13" height="13" rx="2"/>
+      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+    </symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24">
+      <path d="M18 6 6 18M6 6l12 12"/>
+    </symbol>
+    <symbol id="icon-left" viewBox="0 0 24 24">
+      <path d="m15 18-6-6 6-6"/>
+    </symbol>
+    <symbol id="icon-right" viewBox="0 0 24 24">
+      <path d="m9 18 6-6-6-6"/>
+    </symbol>
+  </svg>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="wrap nav-bar">
+      <a class="brand" href="#home" aria-label="Fazil Məmmədzadə">
+        <span class="brand-mark" aria-hidden="true">
+          <svg><use href="#fm-logo"/></svg>
+        </span>
+        <span>Fazil Məmmədzadə</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#home" data-i18n="navHome">Home</a>
+        <a href="#stoksy" class="nav-stoksy">
+          <span class="nav-stoksy-dot" aria-hidden="true"></span>
+          <span data-i18n="navStoksy">Stoksy ERP</span>
+        </a>
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#skills" data-i18n="navSkills">Skills</a>
+        <a href="#projects" data-i18n="navProjects">Projects</a>
+        <a href="#certificates" data-i18n="navCerts">Certificates</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="nav-controls">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button id="enBtn" type="button" aria-pressed="true">EN</button>
+          <button id="azBtn" type="button" aria-pressed="false">AZ</button>
+        </div>
+
+        <button class="ctrl-btn" id="snowBtn" type="button" aria-pressed="true" data-i18n-aria="snowLabel" aria-label="Toggle snow effect" title="Winter Snow">
+          <svg class="icon" aria-hidden="true"><use href="#icon-snow"/></svg>
+        </button>
+
+        <button class="ctrl-btn" id="themeBtn" type="button" aria-pressed="false" data-i18n-aria="themeLabel" aria-label="Toggle light and dark theme" title="Theme">
+          <svg class="icon" aria-hidden="true"><use href="#icon-theme"/></svg>
+        </button>
+
+        <button class="ctrl-btn menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="navLinks" data-i18n-aria="menuLabel" aria-label="Toggle navigation menu">
+          <svg class="icon" aria-hidden="true"><use href="#icon-menu"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div class="reveal">
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span data-i18n="heroStatus">Full-Stack .NET Developer · Azerbaijan</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="hero-greeting" data-i18n="heroGreeting">Hello, I am</span>
+            <span class="hero-name">Fazil Məmmədzadə</span>
+          </h1>
+
+          <p class="hero-lead" data-i18n-html="heroLead">
+            I build production-grade business software, cloud APIs, and desktop applications with <strong>C#</strong>, <strong>.NET 10</strong>, <strong>ASP.NET Core</strong>, and <strong>SQL Server</strong>. Creator of <strong>Stoksy</strong>, a live multi-tenant ERP & POS platform.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#stoksy" class="btn btn-stoksy">
+              <span data-i18n="heroCtaStoksy">Explore Stoksy ERP</span>
+              <svg class="icon" style="width:16px;height:16px" aria-hidden="true"><use href="#icon-arrow"/></svg>
+            </a>
+            <a href="#projects" class="btn btn-primary" data-i18n="heroCtaProjects">Other Projects</a>
+            <a href="#contact" class="btn btn-ghost" data-i18n="heroCtaContact">Get in Touch</a>
+          </div>
+
+          <div class="hero-socials">
+            <a class="social-pill" href="https://github.com/fazilmemmedzade" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <svg class="icon" aria-hidden="true"><use href="#icon-github"/></svg>
+            </a>
+            <a class="social-pill" href="https://orbiterm.dev/u/Fazil/9019" target="_blank" rel="noopener noreferrer" aria-label="Orbiterm">
+              <svg class="icon" aria-hidden="true"><use href="#icon-terminal"/></svg>
+            </a>
+            <a class="social-pill" href="https://t.me/fazil_memmedzade" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
+              <svg class="icon" aria-hidden="true"><use href="#icon-send"/></svg>
+            </a>
+            <a class="social-pill" href="mailto:fazilmmmdzad48@gmail.com" aria-label="Email">
+              <svg class="icon" aria-hidden="true"><use href="#icon-mail"/></svg>
+            </a>
+            <a class="social-pill" href="https://www.instagram.com/fazil_memmedzade/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <svg class="icon" aria-hidden="true"><use href="#icon-instagram"/></svg>
+            </a>
+            <span class="winter-season-badge">
+              <svg class="icon" style="width:13px;height:13px" aria-hidden="true"><use href="#icon-snow"/></svg>
+              <span data-i18n="winterEdition">Winter Edition</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-panel reveal" style="--d:0.12s">
+          <div class="code-window" aria-hidden="true">
+            <div class="code-topbar">
+              <div class="code-dots"><i></i><i></i><i></i></div>
+              <span class="code-tab">StoksyHost.cs</span>
+              <span>.NET 10</span>
+            </div>
+<pre class="code-body"><span class="ln">01</span><span class="kw">var</span> builder = <span class="tp">WebApplication</span>.<span class="fn">CreateBuilder</span>(args);
+<span class="ln">02</span>
+<span class="ln">03</span>builder.Services
+<span class="ln">04</span>    .<span class="fn">AddStoksyDb</span>(<span class="str">"SqlServer"</span>)
+<span class="ln">05</span>    .<span class="fn">AddMultiTenantSecurity</span>(opt =&gt; opt.Totp2FA = <span class="kw">true</span>)
+<span class="ln">06</span>    .<span class="fn">AddPosGatewayMtls</span>()
+<span class="ln">07</span>    .<span class="fn">AddLocalization</span>(<span class="str">"az"</span>, <span class="str">"en"</span>, <span class="str">"ru"</span>, <span class="str">"tr"</span>);
+<span class="ln">08</span>
+<span class="ln">09</span><span class="kw">var</span> app = builder.<span class="fn">Build</span>();
+<span class="ln">10</span>app.<span class="fn">UseCspNonce</span>().<span class="fn">UseRateLimiter</span>();
+<span class="ln">11</span>app.<span class="fn">MapErpEndpoints</span>();
+<span class="ln">12</span>app.<span class="fn">Run</span>(); <span class="cm">// https://stoksyerp.com</span><span class="code-caret"></span></pre>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-chip">
+              <strong data-i18n="metricExpNum">3+ yrs</strong>
+              <span data-i18n="metricExpLabel">Hands-on .NET &amp; Web</span>
+            </div>
+            <a class="metric-chip metric-stoksy" href="https://stoksyerp.com" target="_blank" rel="noopener noreferrer">
+              <strong data-i18n="metricLiveNum">LIVE</strong>
+              <span data-i18n="metricLiveLabel">stoksyerp.com in Cloud</span>
+            </a>
+            <div class="metric-chip">
+              <strong data-i18n="metricTestsNum">174+</strong>
+              <span data-i18n="metricTestsLabel">Automated ERP Tests</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle Arctic Mountain Silhouette -->
+      <svg class="hero-ridge" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="ridgeGrad1" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+            <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+          </linearGradient>
+          <linearGradient id="ridgeGrad2" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#94c5f8" stop-opacity="0.10"/>
+            <stop offset="100%" stop-color="#94c5f8" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <path fill="url(#ridgeGrad2)" d="M0 160 L0 112 L190 52 L380 105 L610 34 L860 98 L1080 44 L1290 92 L1440 58 L1440 160 Z"/>
+        <path fill="url(#ridgeGrad1)" d="M0 160 L0 132 L260 76 L510 124 L760 64 L1020 118 L1240 72 L1440 108 L1440 160 Z"/>
+      </svg>
+    </section>
+
+    <!-- STOKSY FLAGSHIP SHOWCASE (Distinct, Branded, Interactive) -->
+    <section class="stoksy-section" id="stoksy" aria-labelledby="stoksyHeading">
+      <div class="wrap">
+        <div class="stoksy-shell reveal">
+          <div class="stoksy-top">
+            <div class="stoksy-brand-wrap">
+              <div class="stoksy-logo-box">
+                <img src="./assets/stoksy/logo-white.png" alt="Stoksy Logo" width="44" height="44">
+              </div>
+              <div>
+                <div class="stoksy-badges">
+                  <span class="stoksy-flagship-tag" data-i18n="stoksyFlagship">FLAGSHIP PRODUCT</span>
+                  <span class="stoksy-live-pill">
+                    <span class="pulse-dot" aria-hidden="true"></span>
+                    <span data-i18n="stoksyLive">LIVE PRODUCTION</span>
+                  </span>
+                </div>
+                <div class="stoksy-title-row">
+                  <h2 id="stoksyHeading">STOKSY ERP &amp; POS</h2>
+                  <span class="stoksy-domain">stoksyerp.com</span>
+                </div>
+                <p class="stoksy-summary" data-i18n="stoksySummary">
+                  A complete multi-tenant Cloud & Offline LAN ERP, POS, CRM, and HR platform engineered from scratch on .NET 10, EF Core 10, SQL Server, WPF Desktop POS, and Docker Compose with Caddy SSL.
+                </p>
+              </div>
+            </div>
+
+            <div class="stoksy-cta-group">
+              <a class="btn btn-stoksy" href="https://stoksyerp.com" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" style="width:17px;height:17px" aria-hidden="true"><use href="#icon-globe"/></svg>
+                <span data-i18n="stoksyVisit">Visit stoksyerp.com</span>
+                <svg class="icon" style="width:15px;height:15px" aria-hidden="true"><use href="#icon-arrow"/></svg>
+              </a>
+              <span class="stoksy-meta-note" data-i18n="stoksyMeta">Cloud (Madrid VPS) · Offline LAN Installer · 4 Languages</span>
+            </div>
+          </div>
+
+          <!-- Interactive Multi-Screen Showcase -->
+          <div class="stoksy-showcase">
+            <div class="stoksy-tabs-bar">
+              <div class="stoksy-tabs" id="stoksyTabs" role="tablist" aria-label="Stoksy application views"></div>
+              <span class="stoksy-zoom-hint">
+                <svg class="icon" style="width:14px;height:14px" aria-hidden="true"><use href="#icon-zoom"/></svg>
+                <span data-i18n="stoksyZoomHint">Click any screen to zoom</span>
+              </span>
+            </div>
+
+            <div class="stoksy-stage">
+              <!-- Desktop App Browser Frame -->
+              <div class="stoksy-browser">
+                <div class="browser-chrome">
+                  <div class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                  <div class="browser-url" id="stoksyBrowserUrl">app.stoksyerp.com/Dashboard</div>
+                  <button class="browser-expand" id="stoksyExpandBtn" type="button">
+                    <svg class="icon" style="width:13px;height:13px" aria-hidden="true"><use href="#icon-zoom"/></svg>
+                    <span data-i18n="stoksyExpand">Zoom</span>
+                  </button>
+                </div>
+
+                <div class="browser-viewport" id="stoksyViewport" role="button" tabindex="0" aria-label="Open Stoksy screenshot fullscreen">
+                  <img id="stoksyMainImg" src="./assets/stoksy/en/dashboard.webp" alt="Stoksy ERP Dashboard" width="1280" height="800">
+                </div>
+
+                <div class="screen-caption-bar">
+                  <div>
+                    <strong id="stoksyCaptionTitle">Executive ERP Dashboard</strong>
+                    <span id="stoksyCaptionDesc">Real-time net profit margin, expense ratio, cash flow KPIs, and sales trend analytics.</span>
+                  </div>
+                  <span class="screen-step-count" id="stoksyStepCount">01 / 05</span>
+                </div>
+              </div>
+
+              <!-- Mobile Responsive ERP Frame -->
+              <div class="stoksy-phone-card">
+                <button class="phone-frame" id="stoksyPhoneBtn" type="button" aria-label="Inspect Stoksy mobile view">
+                  <div class="phone-notch" aria-hidden="true"></div>
+                  <div class="phone-screen">
+                    <img id="stoksyMobileImg" loading="lazy" src="./assets/stoksy/en/mobile-dashboard.webp" alt="Stoksy Mobile Dashboard" width="390" height="844">
+                  </div>
+                </button>
+                <span class="phone-label" data-i18n="stoksyMobileLabel">Mobile Web ERP · 4 Languages</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Architecture Pillars -->
+          <div class="stoksy-pillars">
+            <article class="pillar-card">
+              <div class="pillar-icon"><svg class="icon" aria-hidden="true"><use href="#icon-layers"/></svg></div>
+              <h3 data-i18n="pillar1Title">Multi-Tenant ERP &amp; 4 Languages</h3>
+              <p data-i18n="pillar1Desc">Full AZ, EN, RU, and TR localization covering Sales, Warehouse, Stock Counts, Finance, Debts, HR, Branches, and SuperAdmin billing.</p>
+            </article>
+            <article class="pillar-card">
+              <div class="pillar-icon"><svg class="icon" aria-hidden="true"><use href="#icon-cloud"/></svg></div>
+              <h3 data-i18n="pillar2Title">Hybrid Cloud &amp; Offline LAN</h3>
+              <p data-i18n="pillar2Desc">Deployed on Ubuntu 24.04 VPS with 5 Docker services + Caddy SSL, alongside a standalone Windows Inno Setup offline installer.</p>
+            </article>
+            <article class="pillar-card">
+              <div class="pillar-icon"><svg class="icon" aria-hidden="true"><use href="#icon-monitor"/></svg></div>
+              <h3 data-i18n="pillar3Title">WPF POS &amp; mTLS Gateway</h3>
+              <p data-i18n="pillar3Desc">Dedicated .NET 10 Windows POS terminal paired with certificate-pinned PosGateway and an isolated Chromium PDF printing engine.</p>
+            </article>
+            <article class="pillar-card">
+              <div class="pillar-icon"><svg class="icon" aria-hidden="true"><use href="#icon-shield"/></svg></div>
+              <h3 data-i18n="pillar4Title">Security &amp; Quality Audited</h3>
+              <p data-i18n="pillar4Desc">Hardened against OWASP Top 10:2025 / ASVS 5.0 with TOTP 2FA, PBKDF2-SHA512 hashing, CSP nonces, RBAC, and 174+ passing tests.</p>
+            </article>
+          </div>
+
+          <div class="stoksy-stack-row" aria-label="Stoksy technologies">
+            <span class="stoksy-chip">.NET 10</span>
+            <span class="stoksy-chip">ASP.NET Core MVC &amp; API</span>
+            <span class="stoksy-chip">EF Core 10</span>
+            <span class="stoksy-chip">SQL Server 2022</span>
+            <span class="stoksy-chip">WPF POS Desktop</span>
+            <span class="stoksy-chip">mTLS PosGateway</span>
+            <span class="stoksy-chip">Docker Compose</span>
+            <span class="stoksy-chip">Caddy SSL</span>
+            <span class="stoksy-chip">Chromium PDF</span>
+            <span class="stoksy-chip">TOTP 2FA</span>
+            <span class="stoksy-chip">Inno Setup</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Bento Section -->
+    <section class="section" id="about">
+      <div class="wrap">
+        <div class="section-header reveal">
+          <div>
+            <div class="section-kicker" data-i18n="aboutKicker">About Me</div>
+            <h2 class="section-title" data-i18n="aboutTitle">Engineering real products early</h2>
+          </div>
+        </div>
+
+        <div class="about-bento">
+          <div class="frost-card about-story reveal">
+            <div>
+              <p data-i18n="aboutP1">
+                I am a 16-year-old Full-Stack .NET developer and 10th-grade student from Azerbaijan (Sumgayit / Absheron), preparing for a future in Computer Engineering while competing in Informatics Olympiad (RFO, C++) preparation.
+              </p>
+              <p data-i18n-html="aboutP2">
+                Over the last 3 years, I have focused on going beyond toy demos to ship structured, maintainable systems. My flagship work, <strong>Stoksy</strong>, handles real-world retail, warehouse, debt, and multi-branch operations in production.
+              </p>
+            </div>
+
+            <div class="lang-badges" aria-label="Spoken languages">
+              <span class="lang-badge"><span data-i18n="langAz">Azerbaijani</span> <b data-i18n="langAzLvl">Native</b></span>
+              <span class="lang-badge"><span data-i18n="langTr">Turkish</span> <b data-i18n="langTrLvl">Fluent</b></span>
+              <span class="lang-badge"><span data-i18n="langEn">English</span> <b data-i18n="langEnLvl">Technical / A2</b></span>
+              <span class="lang-badge"><span data-i18n="langAr">Arabic</span> <b data-i18n="langArLvl">Grammar B2-C1</b></span>
+            </div>
+          </div>
+
+          <div class="about-stats-grid reveal" style="--d:0.1s">
+            <div class="frost-card stat-card">
+              <small data-i18n="stat1Label">Location</small>
+              <strong data-i18n="stat1Val">Azerbaijan</strong>
+              <span data-i18n="stat1Sub">Absheron / Sumgayit</span>
+            </div>
+            <div class="frost-card stat-card">
+              <small data-i18n="stat2Label">Education &amp; Goal</small>
+              <strong data-i18n="stat2Val">Grade 10</strong>
+              <span data-i18n="stat2Sub">Computer Engineering track</span>
+            </div>
+            <div class="frost-card stat-card">
+              <small data-i18n="stat3Label">Algorithms</small>
+              <strong data-i18n="stat3Val">RFO · C++</strong>
+              <span data-i18n="stat3Sub">Informatics Olympiad prep</span>
+            </div>
+            <div class="frost-card stat-card">
+              <small data-i18n="stat4Label">Core Focus</small>
+              <strong data-i18n="stat4Val">.NET 10</strong>
+              <span data-i18n="stat4Sub">Backend, ERP &amp; Desktop</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Matrix -->
+    <section class="section" id="skills">
+      <div class="wrap">
+        <div class="section-header reveal">
+          <div>
+            <div class="section-kicker" data-i18n="skillsKicker">Tech Stack</div>
+            <h2 class="section-title" data-i18n="skillsTitle">Technologies &amp; tools I build with</h2>
+            <p class="section-subtitle" data-i18n="skillsSubtitle">From multi-layered ASP.NET Core backends and SQL Server schemas to WPF desktop terminals and Dockerized Linux deployments.</p>
+          </div>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Other Projects -->
+    <section class="section" id="projects">
+      <div class="wrap">
+        <div class="section-header reveal">
+          <div>
+            <div class="section-kicker" data-i18n="projectsKicker">More Work</div>
+            <h2 class="section-title" data-i18n="projectsTitle">Selected projects</h2>
+            <p class="section-subtitle" data-i18n="projectsSubtitle">Web applications, AI utilities, and Windows desktop tools built alongside Stoksy.</p>
+          </div>
+          <a class="section-link" href="https://github.com/fazilmemmedzade?tab=repositories" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="allRepos">All GitHub Repos</span>
+            <svg class="icon" style="width:15px;height:15px" aria-hidden="true"><use href="#icon-arrow"/></svg>
+          </a>
+        </div>
+
+        <div class="filter-bar reveal" role="group" aria-label="Filter projects">
+          <button class="filter-btn" type="button" data-filter="all" aria-pressed="true" data-i18n="filterAll">All</button>
+          <button class="filter-btn" type="button" data-filter="dotnet" aria-pressed="false" data-i18n="filterDotnet">.NET &amp; Web</button>
+          <button class="filter-btn" type="button" data-filter="desktop" aria-pressed="false" data-i18n="filterDesktop">Desktop</button>
+          <button class="filter-btn" type="button" data-filter="ai" aria-pressed="false" data-i18n="filterAi">AI &amp; React</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Engineering Capabilities & Workflow -->
+    <section class="section" id="expertise">
+      <div class="wrap">
+        <div class="section-header reveal">
+          <div>
+            <div class="section-kicker" data-i18n="expKicker">Capabilities</div>
+            <h2 class="section-title" data-i18n="expTitle">Engineering focus &amp; workflow</h2>
+          </div>
+        </div>
+
+        <div class="expertise-grid">
+          <article class="frost-card exp-card reveal">
+            <span class="exp-num" data-i18n="exp1Tag">01 / BACKEND &amp; ARCHITECTURE</span>
+            <h3 data-i18n="exp1Title">ASP.NET Core &amp; Business Logic</h3>
+            <p data-i18n="exp1Desc">Designing clean layered APIs, multi-tenant authorization, TOTP 2FA authentication, audit trails, and reliable financial calculations.</p>
+            <div class="exp-stack">C# · .NET 10 · Web API · MVC · JWT · 2FA</div>
+          </article>
+
+          <article class="frost-card exp-card reveal" style="--d:0.08s">
+            <span class="exp-num" data-i18n="exp2Tag">02 / DATA &amp; INFRASTRUCTURE</span>
+            <h3 data-i18n="exp2Title">SQL Server &amp; Linux Deployment</h3>
+            <p data-i18n="exp2Desc">Schema design with EF Core &amp; Dapper, automated backups, Docker Compose orchestration, Caddy HTTPS, and zero-warning releases.</p>
+            <div class="exp-stack">SQL Server · EF Core · Docker · Ubuntu · Caddy</div>
+          </article>
+
+          <article class="frost-card exp-card reveal" style="--d:0.16s">
+            <span class="exp-num" data-i18n="exp3Tag">03 / INTERFACES &amp; DESKTOP</span>
+            <h3 data-i18n="exp3Title">Web UI &amp; WPF Applications</h3>
+            <p data-i18n="exp3Desc">Responsive multi-language interfaces in HTML/CSS/JS and React, plus high-speed Windows desktop tools in WPF and WinForms.</p>
+            <div class="exp-stack">WPF · WinForms · React 18 · HTML/CSS/JS</div>
+          </article>
+        </div>
+
+        <div class="workflow-strip">
+          <div class="wf-step reveal">
+            <b>01</b>
+            <h4 data-i18n="wf1t">Architecture</h4>
+            <p data-i18n="wf1">Model business rules, edge cases, and database relations cleanly before writing code.</p>
+          </div>
+          <div class="wf-step reveal" style="--d:0.06s">
+            <b>02</b>
+            <h4 data-i18n="wf2t">Implementation</h4>
+            <p data-i18n="wf2">Build strongly typed APIs, services, and responsive UI with clear boundaries.</p>
+          </div>
+          <div class="wf-step reveal" style="--d:0.12s">
+            <b>03</b>
+            <h4 data-i18n="wf3t">Hardening &amp; Tests</h4>
+            <p data-i18n="wf3">Verify security controls, permissions, and automated test coverage.</p>
+          </div>
+          <div class="wf-step reveal" style="--d:0.18s">
+            <b>04</b>
+            <h4 data-i18n="wf4t">Production &amp; Polish</h4>
+            <p data-i18n="wf4">Ship to Linux VPS / installers and refine performance from real feedback.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certificates -->
+    <section class="section" id="certificates">
+      <div class="wrap">
+        <div class="section-header reveal">
+          <div>
+            <div class="section-kicker" data-i18n="certKicker">Credentials</div>
+            <h2 class="section-title" data-i18n="certTitle">Certificates &amp; continuous learning</h2>
+          </div>
+        </div>
+
+        <div class="cert-grid" id="certGrid"></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="wrap">
+        <div class="frost-card contact-box reveal">
+          <div class="contact-copy">
+            <div class="section-kicker" data-i18n="contactKicker">Contact</div>
+            <h2 data-i18n="contactTitle">Let’s build something solid</h2>
+            <p data-i18n="contactText">Open to technical feedback on Stoksy, .NET engineering discussions, collaborations, and developer connections.</p>
+            <div class="email-copy-row">
+              <code>fazilmmmdzad48@gmail.com</code>
+              <button class="copy-btn" id="copyEmailBtn" type="button">
+                <svg class="icon" style="width:14px;height:14px" aria-hidden="true"><use href="#icon-copy"/></svg>
+                <span data-i18n="copyEmail">Copy</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="contact-links-grid">
+            <a class="contact-tile tile-stoksy" href="https://stoksyerp.com" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" aria-hidden="true"><use href="#icon-globe"/></svg>
+              <div class="contact-tile-text">
+                <strong>Stoksy ERP</strong>
+                <span>stoksyerp.com</span>
+              </div>
+              <svg class="icon tile-arrow" aria-hidden="true"><use href="#icon-arrow"/></svg>
+            </a>
+
+            <a class="contact-tile" href="https://github.com/fazilmemmedzade" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" aria-hidden="true"><use href="#icon-github"/></svg>
+              <div class="contact-tile-text">
+                <strong>GitHub</strong>
+                <span>@fazilmemmedzade</span>
+              </div>
+              <svg class="icon tile-arrow" aria-hidden="true"><use href="#icon-arrow"/></svg>
+            </a>
+
+            <a class="contact-tile" href="https://orbiterm.dev/u/Fazil/9019" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" aria-hidden="true"><use href="#icon-terminal"/></svg>
+              <div class="contact-tile-text">
+                <strong>Orbiterm</strong>
+                <span>Fazil #9019</span>
+              </div>
+              <svg class="icon tile-arrow" aria-hidden="true"><use href="#icon-arrow"/></svg>
+            </a>
+
+            <a class="contact-tile" href="https://t.me/fazil_memmedzade" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" aria-hidden="true"><use href="#icon-send"/></svg>
+              <div class="contact-tile-text">
+                <strong>Telegram</strong>
+                <span>@fazil_memmedzade</span>
+              </div>
+              <svg class="icon tile-arrow" aria-hidden="true"><use href="#icon-arrow"/></svg>
+            </a>
+
+            <a class="contact-tile" href="https://www.instagram.com/fazil_memmedzade/" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" aria-hidden="true"><use href="#icon-instagram"/></svg>
+              <div class="contact-tile-text">
+                <strong>Instagram</strong>
+                <span>@fazil_memmedzade</span>
+              </div>
+              <svg class="icon tile-arrow" aria-hidden="true"><use href="#icon-arrow"/></svg>
+            </a>
+
+            <a class="contact-tile" href="mailto:fazilmmmdzad48@gmail.com">
+              <svg class="icon" aria-hidden="true"><use href="#icon-mail"/></svg>
+              <div class="contact-tile-text">
+                <strong>Email</strong>
+                <span>fazilmmmdzad48@gmail.com</span>
+              </div>
+              <svg class="icon tile-arrow" aria-hidden="true"><use href="#icon-arrow"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <span>© <span id="year">2026</span> Fazil Məmmədzadə</span>
+      <span data-i18n="footerNote">Crafted in an Arctic Winter palette · Zero frameworks, pure HTML/CSS/JS.</span>
+      <a class="back-top" href="#home">
+        <span data-i18n="backTop">Back to top</span>
+        <svg class="icon" style="width:14px;height:14px" aria-hidden="true"><use href="#icon-up"/></svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Accessible Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="lbTitle">
+    <div class="lightbox-dialog">
+      <div class="lightbox-head">
+        <span class="lightbox-title" id="lbTitle">Preview</span>
+        <div class="lightbox-controls">
+          <button class="lb-btn" id="lbPrev" type="button" aria-label="Previous image">
+            <svg class="icon" aria-hidden="true"><use href="#icon-left"/></svg>
+          </button>
+          <button class="lb-btn" id="lbNext" type="button" aria-label="Next image">
+            <svg class="icon" aria-hidden="true"><use href="#icon-right"/></svg>
+          </button>
+          <button class="lb-btn" id="lbClose" type="button" aria-label="Close preview">
+            <svg class="icon" aria-hidden="true"><use href="#icon-close"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="lightbox-media">
+        <img id="lbImg" src="" alt="">
+      </div>
+      <div class="lightbox-caption" id="lbCaption"></div>
+    </div>
   </div>
- </div>
-</section>
 
-<section class="section about" id="about">
- <div class="wrap about-grid">
-  <div class="reveal">
-   <div class="section-head"><h2 data-i18n="aboutTitle">About Me</h2></div>
-   <p data-i18n="aboutText">I'm a student and developer from Azerbaijan with a strong interest in backend development and software architecture. I enjoy building structured, maintainable applications and learning new technologies through practical projects.</p>
-   <div class="facts">
-    <div class="fact"><small data-i18n="locationLabel">Location</small><strong>Azerbaijan</strong></div>
-    <div class="fact"><small data-i18n="focusLabel">Focus</small><strong>Backend / .NET</strong></div>
-    <div class="fact"><small data-i18n="experienceLabel">Experience</small><strong data-i18n="experienceValue">3 years learning & building</strong></div>
-   </div>
-  </div>
-  <div class="about-visual reveal" style="--d:.12s"><svg class="fm-mark" role="img" aria-label="FM logo"><use href="#logo"/></svg><span>Clean code. Real solutions.</span></div>
- </div>
-</section>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<section class="section tech-section" id="skills">
- <div class="wrap"><div class="tech-label" data-i18n="techTitle">TECHNOLOGIES I WORK WITH</div><div class="tech-grid" id="techGrid"></div></div>
-</section>
-
-<section class="section" id="projects">
- <div class="wrap">
-  <div class="section-head reveal"><h2 data-i18n="featured">Featured Projects</h2><a href="https://github.com/fazilmemmedzade?tab=repositories" target="_blank" rel="noopener"><span data-i18n="allProjects">View All Projects</span> <svg class="i" style="width:14px;height:14px"><use href="#arrow"/></svg></a></div>
-  <div class="projects" id="projectGrid"></div>
- </div>
-</section>
-
-<section class="section section-alt" id="expertise">
- <div class="wrap">
-  <div class="section-head reveal"><h2 data-i18n="expTitle">Technical expertise</h2></div>
-  <div class="expertise-grid">
-   <article class="expertise-card reveal"><small>01 / BACKEND</small><h3>C# &amp; ASP.NET Core</h3><p data-i18n="exp1">API development, application logic, MVC architecture, authentication and server-side integrations.</p><span>Web API · MVC · JWT · LINQ</span></article>
-   <article class="expertise-card reveal" style="--d:.08s"><small>02 / DATABASES</small><h3 data-i18n="exp2t">Data architecture</h3><p data-i18n="exp2">SQL Server, Entity Framework Core, data modeling, queries and database-driven applications.</p><span>SQL Server · EF Core · SQLite</span></article>
-   <article class="expertise-card reveal" style="--d:.16s"><small>03 / FRONTEND</small><h3 data-i18n="exp3t">Web development</h3><p data-i18n="exp3">Responsive interfaces, JavaScript interactions and frontend integration with backend services.</p><span>HTML · CSS · JavaScript · React</span></article>
-  </div>
- </div>
-</section>
-
-<section class="section" id="workflow">
- <div class="wrap">
-  <div class="section-head reveal"><h2 data-i18n="wfTitle">Development workflow</h2></div>
-  <div class="workflow-grid">
-   <div class="workflow-card reveal"><b>01</b><h3 data-i18n="wf1t">Plan</h3><p data-i18n="wf1">Understand requirements and design the data model.</p></div>
-   <div class="workflow-card reveal" style="--d:.08s"><b>02</b><h3 data-i18n="wf2t">Develop</h3><p data-i18n="wf2">Build APIs, business logic and the user interface.</p></div>
-   <div class="workflow-card reveal" style="--d:.16s"><b>03</b><h3 data-i18n="wf3t">Test</h3><p data-i18n="wf3">Check functionality, edge cases and usability.</p></div>
-   <div class="workflow-card reveal" style="--d:.24s"><b>04</b><h3 data-i18n="wf4t">Improve</h3><p data-i18n="wf4">Refine code structure, performance and maintainability.</p></div>
-  </div>
- </div>
-</section>
-
-<section class="section section-alt" id="certificates">
- <div class="wrap">
-  <div class="section-head reveal"><h2 data-i18n="certTitle">Certificates &amp; education</h2></div>
-  <div class="certificate-grid" id="certGrid"></div>
- </div>
-</section>
-
-<section class="section contact" id="contact">
- <div class="wrap reveal">
-  <div class="section-head"><h2 data-i18n="touchTitle">Get In Touch</h2></div>
-  <p data-i18n="touchText">Feel free to reach out for collaborations, questions, or just to connect.</p>
-  <div class="contact-row">
-   <a href="mailto:fazilmmmdzad48@gmail.com"><svg class="i"><use href="#mail"/></svg>Email<svg class="i arrow"><use href="#arrow"/></svg></a>
-   <a href="https://t.me/fazil_memmedzade" target="_blank" rel="noopener"><svg class="i"><use href="#send"/></svg>Telegram<svg class="i arrow"><use href="#arrow"/></svg></a>
-   <a href="https://github.com/fazilmemmedzade" target="_blank" rel="noopener"><svg class="i"><use href="#github"/></svg>GitHub<svg class="i arrow"><use href="#arrow"/></svg></a>
-   <a href="https://orbiterm.dev/u/Fazil/9019" target="_blank" rel="noopener"><svg class="i"><use href="#terminal"/></svg>Orbiterm<svg class="i arrow"><use href="#arrow"/></svg></a>
-   <a href="https://www.instagram.com/fazil_memmedzade/" target="_blank" rel="noopener"><svg class="i"><use href="#instagram"/></svg>Instagram<svg class="i arrow"><use href="#arrow"/></svg></a>
-  </div>
- </div>
-</section>
-</main>
-
-<footer>
- <div class="wrap"><span>© <span id="year"></span> Fazil Məmmədzadə</span><span data-i18n="footer">Designed with clarity & purpose.</span><a class="to-top" href="#home"><span data-i18n="top">Back to top</span> <svg class="i" style="width:14px;height:14px"><use href="#up"/></svg></a></div>
-</footer>
-
-<script>
-const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
-const store={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
-
-/* Data */
-const techs=[['HTML','html5/html5-original.svg'],['CSS','css3/css3-original.svg'],['JavaScript','javascript/javascript-original.svg','JS'],['React','react/react-original.svg'],['Bootstrap','bootstrap/bootstrap-original.svg','B'],['Tailwind CSS','tailwindcss/tailwindcss-original.svg','TW'],['jQuery','jquery/jquery-original.svg'],['C#','csharp/csharp-original.svg'],['.NET','dotnetcore/dotnetcore-original.svg'],['SQL Server','microsoftsqlserver/microsoftsqlserver-plain.svg','SQL'],['SQLite','sqlite/sqlite-original.svg','SQLi'],['MongoDB','mongodb/mongodb-original.svg','MDB']];
-const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const RAW='https://raw.githubusercontent.com/fazilmemmedzade/';
-const projects=[
- {key:'refactor',name:'RefactorAI',url:'https://github.com/fazilmemmedzade/RefactorAI',demo:'https://fazilmemmedzade.github.io/RefactorAI/',img:RAW+'My-Files/main/Answer.png',tags:['React 18','JavaScript']},
- {key:'flight',name:'Flight Booking',url:'https://github.com/fazilmemmedzade/FlightBooking',img:RAW+'My-Files/main/FlightBooking.png',tags:['ASP.NET Core','ML.NET']},
- {key:'blog',name:'Blog App',url:'https://github.com/fazilmemmedzade/BlogApp',img:RAW+'My-Files/main/BlogApp.png',tags:['ASP.NET Core','SQL Server']},
- {key:'degrees',name:'Honey Degrees',url:'https://github.com/fazilmemmedzade/Temperature_Transducer',img:RAW+'Temperature_Transducer/main/Annotation%202026-06-30%2008371333.png',tags:['C#','Windows Forms']},
- {key:'photo',name:'Honey Photo',url:'https://github.com/fazilmemmedzade/HoneyPhoto',img:RAW+'HoneyPhoto/master/Annotation%202026-06-30%2008394533.png',tags:['C#','Windows Forms']},
- {key:'meeting',name:'Meeting App',url:'https://github.com/fazilmemmedzade/MeetingApp',img:RAW+'My-Files/main/Meeting4.png',tags:['ASP.NET Core','MVC']}
-];
-const certs=[
- {file:'AspDotNetCertificate.png',alt:'ASP.NET Core course certificate',key:'c1'},
- {file:'CsCertificate.png',alt:'C# course certificate',key:'c2'},
- {file:'HtmlCssJsCertificate.png',alt:'HTML CSS JavaScript course certificate',key:'c3'}
-];
-const dict={
-en:{skip:'Skip to content',navHome:'Home',navAbout:'About',navSkills:'Skills',navProjects:'Projects',navCerts:'Certificates',navContact:'Contact',role:'Full-Stack .NET Developer',hello:"Hello, I'm",intro:"I'm a developer from Azerbaijan focused on C#, ASP.NET Core, SQL Server, and building practical web applications, APIs, and business software.",viewWork:'View My Work →',contactMe:'Contact Me',techTitle:'TECHNOLOGIES I WORK WITH',featured:'Featured Projects',allProjects:'View All Projects',aboutTitle:'About Me',aboutText:"I'm a student and developer from Azerbaijan with a strong interest in backend development and software architecture. I enjoy building structured, maintainable applications and learning new technologies through practical projects.",locationLabel:'Location',focusLabel:'Focus',experienceLabel:'Experience',experienceValue:'3 years learning & building',expTitle:'Technical expertise',exp1:'API development, application logic, MVC architecture, authentication and server-side integrations.',exp2t:'Data architecture',exp2:'SQL Server, Entity Framework Core, data modeling, queries and database-driven applications.',exp3t:'Web development',exp3:'Responsive interfaces, JavaScript interactions and frontend integration with backend services.',wfTitle:'Development workflow',wf1t:'Plan',wf1:'Understand requirements and design the data model.',wf2t:'Develop',wf2:'Build APIs, business logic and the user interface.',wf3t:'Test',wf3:'Check functionality, edge cases and usability.',wf4t:'Improve',wf4:'Refine code structure, performance and maintainability.',certTitle:'Certificates & education',viewCert:'View certificate',certLabel:'CERTIFICATE',c1:'Web Development with ASP.NET Core',c2:'C# Beginner and Advanced',c3:'HTML, CSS and JavaScript',touchTitle:'Get In Touch',touchText:'Feel free to reach out for collaborations, questions, or just to connect.',footer:'Designed with clarity & purpose.',top:'Back to top',code:'Code',demo:'Live Demo',unavailable:'Screenshot unavailable',
- desc:{refactor:'An AI-powered developer assistant for programming questions, code analysis, debugging, and refactoring.',flight:'A flight reservation system with booking, check-in, administration, and machine learning-based predictions.',blog:'A blogging platform with posts, profiles, following, likes, and comments.',degrees:'A desktop temperature converter for Celsius, Fahrenheit, and Kelvin.',photo:'A Windows desktop application for viewing, editing, resizing, and converting images.',meeting:'A web application for meeting participant registration and attendance status.'}},
-az:{skip:'Məzmuna keç',navHome:'Ana səhifə',navAbout:'Haqqımda',navSkills:'Bacarıqlar',navProjects:'Layihələr',navCerts:'Sertifikatlar',navContact:'Əlaqə',role:'Full-Stack .NET Developer',hello:'Salam, mən',intro:'C#, ASP.NET Core və SQL Server texnologiyalarına fokuslanan, veb tətbiqləri, API-lər və biznes proqramları hazırlayan Azərbaycandan bir developerəm.',viewWork:'Layihələrim →',contactMe:'Əlaqə saxla',techTitle:'İŞLƏDİYİM TEXNOLOGİYALAR',featured:'Seçilmiş layihələr',allProjects:'Bütün layihələr',aboutTitle:'Haqqımda',aboutText:'Azərbaycandan olan tələbə və developerəm. Backend development və proqram təminatı arxitekturasına maraq göstərirəm. Strukturlaşdırılmış, dəstəklənə bilən tətbiqlər hazırlamağı və real layihələrlə öyrənməyi sevirəm.',locationLabel:'Məkan',focusLabel:'İxtisas',experienceLabel:'Təcrübə',experienceValue:'3 il öyrənmə və layihələr',expTitle:'Texniki bacarıqlar',exp1:'API development, tətbiq məntiqi, MVC arxitekturası, autentifikasiya və server tərəfi inteqrasiyalar.',exp2t:'Data arxitekturası',exp2:'SQL Server, Entity Framework Core, data modelləşdirmə, sorğular və verilənlər bazası əsaslı tətbiqlər.',exp3t:'Veb development',exp3:'Responsiv interfeyslər, JavaScript interaksiyaları və backend ilə frontend inteqrasiyası.',wfTitle:'İş prosesi',wf1t:'Planlama',wf1:'Tələbləri anlamaq və data modelini dizayn etmək.',wf2t:'Hazırlama',wf2:'API-lər, biznes məntiqi və istifadəçi interfeysi qurmaq.',wf3t:'Test',wf3:'Funksionallığı, istisna halları və rahatlığı yoxlamaq.',wf4t:'Təkmilləşdirmə',wf4:'Kod strukturunu, performansı və dəstəyi yaxşılaşdırmaq.',certTitle:'Sertifikatlar və təhsil',viewCert:'Sertifikata bax',certLabel:'SERTİFİKAT',c1:'ASP.NET Core ilə veb development',c2:'C# başlanğıc və irəli səviyyə',c3:'HTML, CSS və JavaScript',touchTitle:'Əlaqə',touchText:'Əməkdaşlıq, suallar və ya sadəcə tanışlıq üçün mənimlə əlaqə saxlaya bilərsiniz.',footer:'Aydınlıq və məqsədlə hazırlanıb.',top:'Yuxarı',code:'Kod',demo:'Canlı demo',unavailable:'Şəkil əlçatan deyil',
- desc:{refactor:'Proqramlaşdırma sualları, kod analizi, debugging və refactoring üçün AI developer köməkçisi.',flight:'Bilet rezervasiyası, check-in, idarəetmə və machine learning proqnozları olan aviasiya sistemi.',blog:'Yazılar, profillər, izləmə, bəyənmə və şərhlər olan bloq platforması.',degrees:'Selsi, Faranheyt və Kelvin arasında çevirmə üçün masaüstü proqram.',photo:'Şəkillərə baxmaq, onları redaktə etmək, ölçüsünü dəyişmək və çevirmək üçün Windows proqramı.',meeting:'Görüş iştirakçılarının qeydiyyatı və iştirak statusu üçün veb tətbiqi.'}}
-};
-const ARROW='<svg class="i" style="width:13px;height:13px;vertical-align:-2px"><use href="#arrow"/></svg>';
-
-/* Render */
-$('#techGrid').innerHTML=techs.map(([n,p,f])=>`<div class="tech"><div class="tech-logo"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/${p}" alt="" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tech-fallback" hidden>${f||n}</span></div><span>${n}</span></div>`).join('');
-
-function renderProjects(){
- const d=dict[lang];
- $('#projectGrid').innerHTML=projects.map((p,i)=>`<article class="project reveal" style="--d:${(i%3)*.08}s"><div class="project-image"><img loading="lazy" src="${p.img}" alt="${esc(p.name)} screenshot" onerror="this.parentNode.classList.add('failed')"><div class="image-fallback">${esc(p.name)} · ${d.unavailable}</div></div><h3>${esc(p.name)}</h3><p>${d.desc[p.key]}</p><div class="tags">${p.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div><div class="project-links"><a href="${p.url}" target="_blank" rel="noopener">${d.code} →</a>${p.demo?`<a href="${p.demo}" target="_blank" rel="noopener">${d.demo} ${ARROW}</a>`:''}</div></article>`).join('');
- observe();
-}
-function renderCerts(){
- const d=dict[lang],B='https://github.com/fazilmemmedzade/portfolio/blob/main/';
- $('#certGrid').innerHTML=certs.map((c,i)=>`<article class="certificate-card reveal" style="--d:${i*.08}s"><a class="certificate-preview" href="${B+c.file}" target="_blank" rel="noopener noreferrer" aria-label="${d.viewCert}: ${d[c.key]}"><img loading="lazy" src="${RAW}portfolio/main/${c.file}" alt="${c.alt}" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="certificate-unavailable" hidden>${d.viewCert} ↗</span></a><div class="certificate-info"><small>0${i+1} / ${d.certLabel}</small><h3>${d[c.key]}</h3><a href="${B+c.file}" target="_blank" rel="noopener noreferrer">${d.viewCert} ${ARROW}</a></div></article>`).join('');
- observe();
-}
-
-/* Reveal */
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.08});
-function observe(){$$('.reveal:not(.visible)').forEach(el=>io.observe(el))}
-
-/* Language */
-let lang=store.get('portfolio-lang');if(!dict[lang])lang=(navigator.language||'').startsWith('az')?'az':'en';
-function setLang(l){
- lang=l;store.set('portfolio-lang',l);document.documentElement.lang=l;
- $$('[data-i18n]').forEach(el=>{const v=dict[l][el.dataset.i18n];if(v)el.textContent=v});
- $('#enBtn').setAttribute('aria-pressed',l==='en');$('#azBtn').setAttribute('aria-pressed',l==='az');
- renderProjects();renderCerts();
-}
-$('#enBtn').onclick=()=>setLang('en');$('#azBtn').onclick=()=>setLang('az');
-
-/* Theme */
-function setTheme(t){document.documentElement.classList.toggle('light',t==='light');store.set('portfolio-theme',t);$('meta[name=theme-color]').content=t==='light'?'#f4f8fc':'#06111f'}
-setTheme(store.get('portfolio-theme')||'dark');
-$('#themeBtn').onclick=()=>setTheme(document.documentElement.classList.contains('light')?'dark':'light');
-
-/* Mobile menu */
-const nl=$('#navlinks'),mb=$('#menuBtn');
-mb.onclick=()=>{const o=nl.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
-$$('.navlinks a').forEach(a=>a.addEventListener('click',()=>{nl.classList.remove('open');mb.setAttribute('aria-expanded',false)}));
-addEventListener('keydown',e=>{if(e.key==='Escape'){nl.classList.remove('open');mb.setAttribute('aria-expanded',false)}});
-
-/* Scroll spy + progress */
-const links=[...$$('.navlinks a')],map=new Map(links.map(a=>[a.getAttribute('href').slice(1),a]));
-const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.remove('active'));const a=map.get(e.target.id);if(a)a.classList.add('active')}}),{rootMargin:'-45% 0px -50% 0px'});
-map.forEach((_,id)=>{const s=document.getElementById(id);if(s)spy.observe(s)});
-const bar=$('#progress');
-addEventListener('scroll',()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
-
-$('#year').textContent=new Date().getFullYear();
-setLang(lang);
-</script>
+  <script src="./assets/js/app.js"></script>
 </body>
 </html>
