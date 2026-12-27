@@ -20,7 +20,7 @@
     String(str).replace(/[&<>"]/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
 
   const RAW_GH = 'https://raw.githubusercontent.com/fazilmemmedzade/';
-  const DEVICON = 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/';
+  const DEVICON = 'https://raw.githubusercontent.com/devicons/devicon/master/icons/';
 
   /* ------------------------------------------------------------------------
      Stoksy 6 Interactive Screens (5 Desktop + 1 Mobile)
@@ -122,12 +122,12 @@
       items: [
         { name: 'C#', icon: 'csharp/csharp-original.svg' },
         { name: '.NET 10 / 9', icon: 'dotnetcore/dotnetcore-original.svg' },
-        { name: 'ASP.NET Core', icon: 'https://cdn.simpleicons.org/dotnet/6E54C8' },
-        { name: 'EF Core & LINQ', icon: 'https://cdn.simpleicons.org/dotnet/4F80B8' },
+        { name: 'ASP.NET Core', icon: 'https://cdn.simpleicons.org/dotnet/8B72E8' },
+        { name: 'EF Core & LINQ', icon: 'https://cdn.simpleicons.org/dotnet/60A5FA' },
         { name: 'Dapper & ADO.NET', svg: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg>' },
         { name: 'WPF Desktop', icon: 'https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Windows-Dark.svg' },
         { name: 'Windows Forms', icon: 'https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Windows-Dark.svg' },
-        { name: 'ML.NET', icon: 'https://cdn.simpleicons.org/dotnet/2E9BB8' },
+        { name: 'ML.NET', icon: 'https://cdn.simpleicons.org/dotnet/38BDF8' },
         { name: 'C++', icon: 'cplusplus/cplusplus-original.svg' }
       ]
     },
@@ -178,7 +178,7 @@
         { name: 'Babel', icon: 'https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Babel.svg' },
         { name: 'npm', icon: 'https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Npm-Dark.svg' },
         { name: 'Inno Setup', svg: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v3h16v-3"/></svg>' },
-        { name: 'Canva', icon: 'https://github.com/fazilmemmedzade/My-Files/blob/main/rounded-in-photoretrica%20(1).png?raw=true' }
+        { name: 'Canva', icon: 'https://raw.githubusercontent.com/fazilmemmedzade/My-Files/main/rounded-in-photoretrica%20(1).png' }
       ]
     },
     {
