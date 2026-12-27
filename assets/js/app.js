@@ -122,12 +122,12 @@
       items: [
         { name: 'C#', icon: 'csharp/csharp-original.svg' },
         { name: '.NET 10 / 9', icon: 'dotnetcore/dotnetcore-original.svg' },
-        { name: 'ASP.NET Core' },
-        { name: 'EF Core & LINQ' },
-        { name: 'Dapper & ADO.NET' },
-        { name: 'WPF Desktop' },
-        { name: 'Windows Forms' },
-        { name: 'ML.NET' },
+        { name: 'ASP.NET Core', icon: 'https://cdn.simpleicons.org/dotnet/6E54C8' },
+        { name: 'EF Core & LINQ', icon: 'https://cdn.simpleicons.org/dotnet/4F80B8' },
+        { name: 'Dapper & ADO.NET', svg: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg>' },
+        { name: 'WPF Desktop', icon: 'https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Windows-Dark.svg' },
+        { name: 'Windows Forms', icon: 'https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Windows-Dark.svg' },
+        { name: 'ML.NET', icon: 'https://cdn.simpleicons.org/dotnet/2E9BB8' },
         { name: 'C++', icon: 'cplusplus/cplusplus-original.svg' }
       ]
     },
@@ -138,12 +138,12 @@
         { name: 'SQL Server', icon: 'microsoftsqlserver/microsoftsqlserver-plain.svg' },
         { name: 'SQLite', icon: 'sqlite/sqlite-original.svg' },
         { name: 'MongoDB', icon: 'mongodb/mongodb-original.svg' },
-        { name: 'Supabase', icon: 'supabase/supabase-original.svg' },
-        { name: 'REST API' },
-        { name: 'JWT & TOTP 2FA' },
-        { name: 'OWASP / ASVS' },
-        { name: 'mTLS Gateway' },
-        { name: 'Swagger & Scalar' }
+        { name: 'Supabase', icon: 'https://cdn.simpleicons.org/supabase/3ECF8E' },
+        { name: 'REST API', icon: 'https://cdn.simpleicons.org/openapiinitiative/6BA539' },
+        { name: 'JWT & TOTP 2FA', icon: 'https://cdn.simpleicons.org/jsonwebtokens/64748B' },
+        { name: 'OWASP / ASVS', icon: 'https://cdn.simpleicons.org/owasp/64748B' },
+        { name: 'mTLS Gateway', icon: 'https://cdn.simpleicons.org/letsencrypt/2B6CB0' },
+        { name: 'Swagger & Scalar', icon: 'https://cdn.simpleicons.org/scalar/64748B' }
       ]
     },
     {
@@ -157,7 +157,7 @@
         { name: 'Tailwind CSS', icon: 'tailwindcss/tailwindcss-original.svg' },
         { name: 'Bootstrap', icon: 'bootstrap/bootstrap-original.svg' },
         { name: 'jQuery', icon: 'jquery/jquery-original.svg' },
-        { name: '4-Lang i18n' }
+        { name: '4-Lang i18n', icon: 'https://cdn.simpleicons.org/i18next/26A69A' }
       ]
     },
     {
@@ -167,12 +167,12 @@
         { name: 'Docker Compose', icon: 'docker/docker-original.svg' },
         { name: 'Ubuntu Linux', icon: 'linux/linux-original.svg' },
         { name: 'Git & GitHub', icon: 'git/git-original.svg' },
-        { name: 'Caddy SSL' },
-        { name: 'OVHcloud VPS' },
+        { name: 'Caddy SSL', icon: 'https://cdn.simpleicons.org/caddy/1F88C0' },
+        { name: 'OVHcloud VPS', icon: 'https://cdn.simpleicons.org/ovh/2B6CB0' },
         { name: 'Visual Studio', icon: 'visualstudio/visualstudio-original.svg' },
         { name: 'VS Code', icon: 'vscode/vscode-original.svg' },
         { name: 'Obsidian', icon: 'https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Obsidian-Dark.svg' },
-        { name: 'Vite & Inno Setup' }
+        { name: 'Vite & Inno Setup', icon: 'https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Vite-Dark.svg' }
       ]
     }
   ];
@@ -561,7 +561,9 @@
             ${row.items
               .map(
                 (item) => `<span class="stack-item">${
-                  item.icon
+                  item.svg
+                    ? item.svg
+                    : item.icon
                     ? `<img loading="lazy" width="15" height="15" src="${item.icon.startsWith('http') ? item.icon : DEVICON + item.icon}" alt="" onerror="this.remove()">`
                     : ''
                 }${escapeHtml(item.name)}</span>`
