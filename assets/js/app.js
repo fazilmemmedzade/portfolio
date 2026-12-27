@@ -138,6 +138,7 @@
         { name: 'SQL Server', icon: 'microsoftsqlserver/microsoftsqlserver-plain.svg' },
         { name: 'SQLite', icon: 'sqlite/sqlite-original.svg' },
         { name: 'MongoDB', icon: 'mongodb/mongodb-original.svg' },
+        { name: 'Supabase', icon: 'supabase/supabase-original.svg' },
         { name: 'REST API' },
         { name: 'JWT & TOTP 2FA' },
         { name: 'OWASP / ASVS' },
@@ -170,6 +171,7 @@
         { name: 'OVHcloud VPS' },
         { name: 'Visual Studio', icon: 'visualstudio/visualstudio-original.svg' },
         { name: 'VS Code', icon: 'vscode/vscode-original.svg' },
+        { name: 'Obsidian', icon: 'https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Obsidian-Dark.svg' },
         { name: 'Vite & Inno Setup' }
       ]
     }
@@ -179,6 +181,17 @@
      Selected Projects
      ------------------------------------------------------------------------ */
   const projects = [
+    {
+      key: 'silicon',
+      category: 'game',
+      name: 'Silicon Street',
+      date: '2026',
+      url: 'https://github.com/fazilmemmedzade/silicon-street',
+      demo: 'https://fazilmemmedzade.github.io/silicon-street/',
+      img: './assets/silicon-street.png',
+      fallback: RAW_GH + 'silicon-street/main/docs/screenshots/01-main-world.png',
+      tags: ['TypeScript', 'Vite', 'Canvas', 'Supabase']
+    },
     {
       key: 'refactor',
       category: 'ai',
@@ -295,15 +308,17 @@
 
       projectsNum: '02 / Selected Work',
       projectsTitle: 'Other Projects',
-      projectsSub: 'Web applications, AI tools, and Windows desktop utilities built alongside Stoksy.',
+      projectsSub: 'Web applications, online game, AI tools, and Windows desktop utilities built alongside Stoksy.',
       allRepos: 'All GitHub Repos',
       filterAll: 'All',
       filterDotnet: '.NET & Web',
+      filterGame: 'Game',
       filterDesktop: 'Desktop',
       filterAi: 'AI & React',
       codeBtn: 'Code',
       demoBtn: 'Live Demo',
       desc: {
+        silicon: '2D top-down online computer store, diagnostics workshop, and business simulator with custom PC building, staff management, night market, global chat, and live leaderboard.',
         refactor: 'React 18 AI developer assistant for code analysis, debugging, programming questions, and refactoring.',
         flight: 'ASP.NET Core MVC (.NET 8) flight booking system with seat selection, check-in, admin panel, and ML.NET predictions.',
         blog: 'Full blogging platform built on ASP.NET Core MVC, Entity Framework Core, and SQL Server.',
@@ -378,15 +393,17 @@
 
       projectsNum: '02 / Seçilmiş İşlər',
       projectsTitle: 'Digər Layihələr',
-      projectsSub: 'Stoksy ilə yanaşı hazırladığım veb tətbiqləri, AI köməkçisi və Windows masaüstü proqramları.',
+      projectsSub: 'Stoksy ilə yanaşı hazırladığım veb tətbiqləri, online oyun, AI köməkçisi və Windows masaüstü proqramları.',
       allRepos: 'Bütün GitHub Repoları',
       filterAll: 'Hamısı',
       filterDotnet: '.NET və Veb',
+      filterGame: 'Oyun',
       filterDesktop: 'Masaüstü',
       filterAi: 'AI və React',
       codeBtn: 'Kod',
       demoBtn: 'Canlı Demo',
       desc: {
+        silicon: 'PC yığımı, detal diaqnostikası, işçi idarəetməsi, gecə bazarı, qlobal çat və canlı liderlər cədvəli olan 2D quş baxışı online kompüter mağazası və biznes simulyatoru.',
         refactor: 'Kod analizi, xəta tapma, proqramlaşdırma sualları və refaktorinq üçün React 18 ilə yazılmış AI köməkçi tətbiqi.',
         flight: 'Oturacaq seçimi, check-in, admin panel və ML.NET proqnozları olan ASP.NET Core MVC (.NET 8) uçuş rezervasiya sistemi.',
         blog: 'ASP.NET Core MVC, Entity Framework Core və SQL Server üzərində qurulmuş tam funksional bloq platforması.',
@@ -545,7 +562,7 @@
               .map(
                 (item) => `<span class="stack-item">${
                   item.icon
-                    ? `<img loading="lazy" width="15" height="15" src="${DEVICON}${item.icon}" alt="" onerror="this.remove()">`
+                    ? `<img loading="lazy" width="15" height="15" src="${item.icon.startsWith('http') ? item.icon : DEVICON + item.icon}" alt="" onerror="this.remove()">`
                     : ''
                 }${escapeHtml(item.name)}</span>`
               )
