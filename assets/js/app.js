@@ -166,13 +166,30 @@
       items: [
         { name: 'Docker Compose', icon: 'docker/docker-original.svg' },
         { name: 'Ubuntu Linux', icon: 'linux/linux-original.svg' },
+        { name: 'Windows', icon: 'https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Windows-Dark.svg' },
         { name: 'Git & GitHub', icon: 'git/git-original.svg' },
         { name: 'Caddy SSL', icon: 'https://cdn.simpleicons.org/caddy/1F88C0' },
         { name: 'OVHcloud VPS', icon: 'https://cdn.simpleicons.org/ovh/2B6CB0' },
+        { name: 'Vercel', icon: 'https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Vercel-Dark.svg' },
         { name: 'Visual Studio', icon: 'visualstudio/visualstudio-original.svg' },
         { name: 'VS Code', icon: 'vscode/vscode-original.svg' },
         { name: 'Obsidian', icon: 'https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Obsidian-Dark.svg' },
-        { name: 'Vite & Inno Setup', icon: 'https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Vite-Dark.svg' }
+        { name: 'Vite', icon: 'https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Vite-Dark.svg' },
+        { name: 'Babel', icon: 'https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Babel.svg' },
+        { name: 'npm', icon: 'https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Npm-Dark.svg' },
+        { name: 'Inno Setup', svg: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v3h16v-3"/></svg>' },
+        { name: 'Canva', icon: 'https://github.com/fazilmemmedzade/My-Files/blob/main/rounded-in-photoretrica%20(1).png?raw=true' }
+      ]
+    },
+    {
+      en: { title: 'AI Tools', sub: 'Development & review' },
+      az: { title: 'AI Alətləri', sub: 'İnkişaf və kod baxışı' },
+      items: [
+        { name: 'ChatGPT', icon: 'https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/chatgpt-icon.png' },
+        { name: 'Codex', icon: 'https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/codex-icon.png' },
+        { name: 'Gemini', icon: 'https://pub-4271c874f759418fbdcd18b0e5cbe024.r2.dev/Gemini/gemini-logo.png' },
+        { name: 'Agy', icon: 'https://cdn.prod.website-files.com/66e2951bf4402c4e4472ef85/6a9a6b7b6dedb44f66e4d701_com.google.antigravity.png' },
+        { name: 'GitHub Copilot', icon: 'https://files.raycast.com/8tewsa7j2w46l4ux51b6h2ln1ij0' }
       ]
     }
   ];
