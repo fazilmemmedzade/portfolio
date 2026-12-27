@@ -205,7 +205,7 @@
       date: '2026',
       url: 'https://github.com/fazilmemmedzade/silicon-street',
       demo: 'https://fazilmemmedzade.github.io/silicon-street/',
-      img: './assets/silicon-street.png',
+      img: './assets/silicon-street.png?v=20261228',
       fallback: RAW_GH + 'silicon-street/main/docs/screenshots/01-main-world.png',
       tags: ['TypeScript', 'Vite', 'Canvas', 'Supabase']
     },
@@ -335,7 +335,7 @@
       codeBtn: 'Code',
       demoBtn: 'Live Demo',
       desc: {
-        silicon: '2D top-down online computer store, diagnostics workshop, and business simulator with custom PC building, staff management, night market, global chat, and live leaderboard.',
+        silicon: '2D top-down online computer store, diagnostics workshop, and business simulator with Stoksy ERP management, custom PC building, automated staff, neighborhood park mini-games, night market raids, global & friend DM chat, exclusive skins, and live leaderboard.',
         refactor: 'React 18 AI developer assistant for code analysis, debugging, programming questions, and refactoring.',
         flight: 'ASP.NET Core MVC (.NET 8) flight booking system with seat selection, check-in, admin panel, and ML.NET predictions.',
         blog: 'Full blogging platform built on ASP.NET Core MVC, Entity Framework Core, and SQL Server.',
@@ -420,7 +420,7 @@
       codeBtn: 'Kod',
       demoBtn: 'Canlı Demo',
       desc: {
-        silicon: 'PC yığımı, detal diaqnostikası, işçi idarəetməsi, gecə bazarı, qlobal çat və canlı liderlər cədvəli olan 2D quş baxışı online kompüter mağazası və biznes simulyatoru.',
+        silicon: 'Stoksy ERP idarəetməsi, PC yığımı, detal diaqnostikası, avtomatik işçilər, Məhəllə Parkı mini oyunları, gecə bazarı reydləri, qlobal və dostlar arası DM çat, eksklüziv skinlər və canlı liderlər cədvəli olan 2D online kompüter mağazası simulyatoru.',
         refactor: 'Kod analizi, xəta tapma, proqramlaşdırma sualları və refaktorinq üçün React 18 ilə yazılmış AI köməkçi tətbiqi.',
         flight: 'Oturacaq seçimi, check-in, admin panel və ML.NET proqnozları olan ASP.NET Core MVC (.NET 8) uçuş rezervasiya sistemi.',
         blog: 'ASP.NET Core MVC, Entity Framework Core və SQL Server üzərində qurulmuş tam funksional bloq platforması.',
