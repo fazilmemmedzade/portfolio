@@ -335,7 +335,7 @@
       codeBtn: 'Code',
       demoBtn: 'Live Demo',
       desc: {
-        silicon: '2D top-down online computer store, diagnostics workshop, and business simulator with Stoksy ERP management, custom PC building, automated staff, neighborhood park mini-games, night market raids, global & friend DM chat, exclusive skins, and live leaderboard.',
+        silicon: '2D top-down online computer store and business simulator (v5.0.1) with 42-plot map, 3-floor synced Stoksy ERP shops, 8 staff roles, layered live PC builder, part-specific diagnostics, redesigned park with free S-curve Mini Aquapark, 25×25 paired skins with SVG preview, smart notifications, and major mobile/desktop optimizations.',
         refactor: 'React 18 AI developer assistant for code analysis, debugging, programming questions, and refactoring.',
         flight: 'ASP.NET Core MVC (.NET 8) flight booking system with seat selection, check-in, admin panel, and ML.NET predictions.',
         blog: 'Full blogging platform built on ASP.NET Core MVC, Entity Framework Core, and SQL Server.',
@@ -420,7 +420,7 @@
       codeBtn: 'Kod',
       demoBtn: 'Canlı Demo',
       desc: {
-        silicon: 'Stoksy ERP idarəetməsi, PC yığımı, detal diaqnostikası, avtomatik işçilər, Məhəllə Parkı mini oyunları, gecə bazarı reydləri, qlobal və dostlar arası DM çat, eksklüziv skinlər və canlı liderlər cədvəli olan 2D online kompüter mağazası simulyatoru.',
+        silicon: '42 obyektli xəritə, 3 mərtəbəli online Stoksy ERP filialları, 8 işçi rolu, qatlı canlı PC yığımı, detala özəl diaqnostika, pulsuz S-əyri Mini Aquapark sürüşkənli yeni park, SVG önizləməli 25×25 cüt skinlər, ağıllı bildiriş filtri və böyük mobil/masaüstü performans optimizasiyaları olan 2D online kompüter mağazası simulyatoru (v5.0.1).',
         refactor: 'Kod analizi, xəta tapma, proqramlaşdırma sualları və refaktorinq üçün React 18 ilə yazılmış AI köməkçi tətbiqi.',
         flight: 'Oturacaq seçimi, check-in, admin panel və ML.NET proqnozları olan ASP.NET Core MVC (.NET 8) uçuş rezervasiya sistemi.',
         blog: 'ASP.NET Core MVC, Entity Framework Core və SQL Server üzərində qurulmuş tam funksional bloq platforması.',
