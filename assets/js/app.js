@@ -205,7 +205,7 @@
       date: '2026',
       url: 'https://github.com/fazilmemmedzade/silicon-street',
       demo: 'https://fazilmemmedzade.github.io/silicon-street/',
-      img: './assets/silicon-street.png?v=20261228',
+      img: './assets/silicon-street.png?v=20261231',
       fallback: RAW_GH + 'silicon-street/main/docs/screenshots/01-main-world.png',
       tags: ['TypeScript', 'Vite', 'Canvas', 'Supabase']
     },
