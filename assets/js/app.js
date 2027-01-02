@@ -226,7 +226,7 @@
       name: 'RefactorAI',
       date: '2026',
       url: 'https://github.com/fazilmemmedzade/RefactorAI',
-      demo: 'https://fazilmemmedzade.github.io/RefactorAI/',
+      demo: 'https://refactorai-dev.vercel.app/',
       img: RAW_GH + 'My-Files/main/Answer.png',
       fallback: './refactorai.svg',
       tags: ['React 18', 'JavaScript', 'AI']
