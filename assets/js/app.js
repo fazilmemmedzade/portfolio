@@ -204,7 +204,7 @@
       name: 'Silicon Street',
       date: '2026',
       url: 'https://github.com/fazilmemmedzade/silicon-street',
-      demo: 'https://fazilmemmedzade.github.io/silicon-street/',
+      demo: 'https://silicon-street.vercel.app/',
       img: './assets/silicon-street.png?v=20261231',
       fallback: RAW_GH + 'silicon-street/main/docs/screenshots/01-main-world.png',
       tags: ['TypeScript', 'Vite', 'Canvas', 'Supabase']
@@ -327,7 +327,7 @@
       demoBtn: 'Live Demo',
       desc: {
         silicon: '2D top-down online computer store and business simulator (v5.0.1) with 42-plot map, 3-floor synced Stoksy ERP shops, 8 staff roles, layered live PC builder, part-specific diagnostics, redesigned park with free S-curve Mini Aquapark, 25×25 paired skins with SVG preview, smart notifications, and major mobile/desktop optimizations.',
-        huruf: 'Fast, offline-ready (PWA) bidirectional Arabic-Azerbaijani dictionary covering 45,000 words and expressions, with diacritic-aware search, root exploration, bookmarks, and light/dark themes.',
+        huruf: 'Fast, offline-ready (PWA) bidirectional Arabic-Azerbaijani dictionary covering 45.000 words and expressions, with diacritic-aware search, root exploration, bookmarks, and light/dark themes.',
         refactor: 'React 18 AI developer assistant for code analysis, debugging, programming questions, and refactoring.',
         flight: 'ASP.NET Core MVC (.NET 8) flight booking system with seat selection, check-in, admin panel, and ML.NET predictions.',
         blog: 'Full blogging platform built on ASP.NET Core MVC, Entity Framework Core, and SQL Server.',
@@ -411,7 +411,7 @@
       demoBtn: 'Canlı Demo',
       desc: {
         silicon: '42 obyektli xəritə, 3 mərtəbəli online Stoksy ERP filialları, 8 işçi rolu, qatlı canlı PC yığımı, detala özəl diaqnostika, pulsuz S-əyri Mini Aquapark sürüşkənli yeni park, SVG önizləməli 25×25 cüt skinlər, ağıllı bildiriş filtri və böyük mobil/masaüstü performans optimizasiyaları olan 2D online kompüter mağazası simulyatoru (v5.0.1).',
-        huruf: '45 000 söz və ifadəni əhatə edən, hərəkəyə həssas iki istiqamətli axtarış, kök üzrə baxış, söz qeyd etmə və gündüz/gecə rejimi olan internetsiz (PWA) ərəbcə və azərbaycanca lüğət tətbiqi.',
+        huruf: '45.000 söz və ifadəni əhatə edən, hərəkəyə həssas iki istiqamətli axtarış, kök üzrə baxış, söz qeyd etmə və gündüz/gecə rejimi olan internetsiz (PWA) ərəbcə və azərbaycanca lüğət tətbiqi.',
         refactor: 'Kod analizi, xəta tapma, proqramlaşdırma sualları və refaktorinq üçün React 18 ilə yazılmış AI köməkçi tətbiqi.',
         flight: 'Oturacaq seçimi, check-in, admin panel və ML.NET proqnozları olan ASP.NET Core MVC (.NET 8) uçuş rezervasiya sistemi.',
         blog: 'ASP.NET Core MVC, Entity Framework Core və SQL Server üzərində qurulmuş tam funksional bloq platforması.',
