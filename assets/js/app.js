@@ -210,6 +210,17 @@
       tags: ['TypeScript', 'Vite', 'Canvas', 'Supabase']
     },
     {
+      key: 'huruf',
+      category: 'dotnet',
+      name: 'huruf.az',
+      date: '2027',
+      url: 'https://github.com/fazilmemmedzade/huruf',
+      demo: 'https://hurufaz.vercel.app',
+      img: './assets/huruf.png',
+      fallback: RAW_GH + 'huruf/main/docs/screenshots/01-desktop-search.png',
+      tags: ['TypeScript', 'Vite', 'PWA', 'Offline']
+    },
+    {
       key: 'refactor',
       category: 'ai',
       name: 'RefactorAI',
@@ -249,26 +260,6 @@
       img: RAW_GH + 'HoneyPhoto/master/Annotation%202026-06-30%2008394533.png',
       fallback: './honey-photo.svg',
       tags: ['C#', '.NET 8', 'Windows Forms']
-    },
-    {
-      key: 'degrees',
-      category: 'desktop',
-      name: 'Honey Degrees',
-      date: 'Mar 2025',
-      url: 'https://github.com/fazilmemmedzade/Temperature_Transducer',
-      img: RAW_GH + 'Temperature_Transducer/main/Annotation%202026-06-30%2008371333.png',
-      fallback: './honey-degrees.svg',
-      tags: ['C#', 'Windows Forms']
-    },
-    {
-      key: 'meeting',
-      category: 'dotnet',
-      name: 'MeetingApp',
-      date: '2025',
-      url: 'https://github.com/fazilmemmedzade/MeetingApp',
-      img: RAW_GH + 'My-Files/main/Meeting4.png',
-      fallback: './meeting-app.svg',
-      tags: ['ASP.NET Core', '.NET 8', 'MVC']
     }
   ];
 
@@ -336,12 +327,11 @@
       demoBtn: 'Live Demo',
       desc: {
         silicon: '2D top-down online computer store and business simulator (v5.0.1) with 42-plot map, 3-floor synced Stoksy ERP shops, 8 staff roles, layered live PC builder, part-specific diagnostics, redesigned park with free S-curve Mini Aquapark, 25×25 paired skins with SVG preview, smart notifications, and major mobile/desktop optimizations.',
+        huruf: 'Fast, offline-ready (PWA) bidirectional Arabic-Azerbaijani dictionary covering 45,000 words and expressions, with diacritic-aware search, root exploration, bookmarks, and light/dark themes.',
         refactor: 'React 18 AI developer assistant for code analysis, debugging, programming questions, and refactoring.',
         flight: 'ASP.NET Core MVC (.NET 8) flight booking system with seat selection, check-in, admin panel, and ML.NET predictions.',
         blog: 'Full blogging platform built on ASP.NET Core MVC, Entity Framework Core, and SQL Server.',
-        photo: 'Windows Forms (.NET 8) desktop application for viewing, editing, resizing, and converting images.',
-        degrees: 'C# Windows Forms desktop converter for Celsius, Fahrenheit, and Kelvin scales.',
-        meeting: 'ASP.NET Core MVC (.NET 8) web application for meeting participant registration and attendance tracking.'
+        photo: 'Windows Forms (.NET 8) desktop application for viewing, editing, resizing, and converting images.'
       },
 
       aboutNum: '03 / Profile & Stack',
@@ -421,12 +411,11 @@
       demoBtn: 'Canlı Demo',
       desc: {
         silicon: '42 obyektli xəritə, 3 mərtəbəli online Stoksy ERP filialları, 8 işçi rolu, qatlı canlı PC yığımı, detala özəl diaqnostika, pulsuz S-əyri Mini Aquapark sürüşkənli yeni park, SVG önizləməli 25×25 cüt skinlər, ağıllı bildiriş filtri və böyük mobil/masaüstü performans optimizasiyaları olan 2D online kompüter mağazası simulyatoru (v5.0.1).',
+        huruf: '45 000 söz və ifadəni əhatə edən, hərəkəyə həssas iki istiqamətli axtarış, kök üzrə baxış, söz qeyd etmə və gündüz/gecə rejimi olan internetsiz (PWA) ərəbcə və azərbaycanca lüğət tətbiqi.',
         refactor: 'Kod analizi, xəta tapma, proqramlaşdırma sualları və refaktorinq üçün React 18 ilə yazılmış AI köməkçi tətbiqi.',
         flight: 'Oturacaq seçimi, check-in, admin panel və ML.NET proqnozları olan ASP.NET Core MVC (.NET 8) uçuş rezervasiya sistemi.',
         blog: 'ASP.NET Core MVC, Entity Framework Core və SQL Server üzərində qurulmuş tam funksional bloq platforması.',
-        photo: 'Şəkillərə baxış, redaktə, ölçüləndirmə və format çevirmə üçün .NET 8 Windows Forms masaüstü proqramı.',
-        degrees: 'Selsi, Farengeyt və Kelvin arasında çevirmə aparan C# Windows Forms masaüstü aləti.',
-        meeting: 'Görüş iştirakçılarının qeydiyyatı və iştirak statusu üçün ASP.NET Core MVC (.NET 8) veb tətbiqi.'
+        photo: 'Şəkillərə baxış, redaktə, ölçüləndirmə və format çevirmə üçün .NET 8 Windows Forms masaüstü proqramı.'
       },
 
       aboutNum: '03 / Profil və Stack',
